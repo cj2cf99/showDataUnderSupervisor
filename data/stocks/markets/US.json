@@ -1,7 +1,7 @@
 {
   "schema": "public-stock-market/1",
   "market": "US",
-  "captured_at_utc": "2026-12-08T21:00:24.796984+00:00",
+  "captured_at_utc": "2026-12-08T23:00:28.394965+00:00",
   "quote_count": 55,
   "by_security_id": {
     "US:AAPL": {
@@ -14,45 +14,45 @@
       "tv_symbol": "NASDAQ:AAPL",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 350.63,
-      "high": 354.35,
+      "high": 354.7,
       "low": 348.16,
-      "close": 352.9101,
-      "price": 352.9101,
-      "daily_return_pct": 0.987266067647233,
-      "weekly_return_pct": 2.035475756787231,
-      "monthly_return_pct": -0.3078813559322034,
-      "ytd_return_pct": 29.624837009421316,
+      "close": 354.05,
+      "price": 354.05,
+      "daily_return_pct": 1.313455044926467,
+      "weekly_return_pct": 2.3650504524821483,
+      "monthly_return_pct": 0.014124293785313947,
+      "ytd_return_pct": 30.043525371434875,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 352.9101,
+          "reference_price": 354.05,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 352.9101,
+          "reference_price": 354.05,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 352.9101,
+          "reference_price": 354.05,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 352.9101,
+          "reference_price": 354.05,
           "retained": false
         }
       }
@@ -67,45 +67,45 @@
       "tv_symbol": "NASDAQ:ADBE",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 214.54,
       "high": 221.59,
       "low": 214,
-      "close": 220.35,
-      "price": 220.35,
-      "daily_return_pct": 2.5312921688148515,
-      "weekly_return_pct": 0.8005489478499543,
-      "monthly_return_pct": -2.6520337411120414,
-      "ytd_return_pct": -37.16404077849862,
+      "close": 220.58,
+      "price": 220.58,
+      "daily_return_pct": 2.638313712716959,
+      "weekly_return_pct": 0.905763952424528,
+      "monthly_return_pct": -2.5835799143223044,
+      "ytd_return_pct": -37.09845298353176,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 220.35,
+          "reference_price": 220.58,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 220.35,
+          "reference_price": 220.58,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 220.35,
+          "reference_price": 220.58,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 220.35,
+          "reference_price": 220.58,
           "retained": false
         }
       }
@@ -120,45 +120,45 @@
       "tv_symbol": "NASDAQ:AMD",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 433.275,
       "high": 433.5899,
       "low": 414.68,
-      "close": 418.77,
-      "price": 418.77,
-      "daily_return_pct": -2.3140264526814285,
-      "weekly_return_pct": -7.17515627078069,
-      "monthly_return_pct": -2.1062228248164927,
-      "ytd_return_pct": 91.30653266331656,
+      "close": 418.96,
+      "price": 418.96,
+      "daily_return_pct": -2.2697053815111197,
+      "weekly_return_pct": -7.133040741233322,
+      "monthly_return_pct": -2.0618074711300185,
+      "ytd_return_pct": 91.39333028780263,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 418.77,
+          "reference_price": 418.96,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 418.77,
+          "reference_price": 418.96,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 418.77,
+          "reference_price": 418.96,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 418.77,
+          "reference_price": 418.96,
           "retained": false
         }
       }
@@ -173,45 +173,45 @@
       "tv_symbol": "NASDAQ:AMZN",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 256.85,
       "high": 261.56,
       "low": 255.66,
-      "close": 259.4832,
-      "price": 259.4832,
-      "daily_return_pct": 1.6544699522056023,
-      "weekly_return_pct": 1.9500235737859501,
-      "monthly_return_pct": 0.2872381541315613,
-      "ytd_return_pct": 12.165297830033719,
+      "close": 259.43,
+      "price": 259.43,
+      "daily_return_pct": 1.6336284572592712,
+      "weekly_return_pct": 1.9291214835769277,
+      "monthly_return_pct": 0.2666769730231111,
+      "ytd_return_pct": 12.142301374600157,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 259.4832,
+          "reference_price": 259.43,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 259.4832,
+          "reference_price": 259.43,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 259.4832,
+          "reference_price": 259.43,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 259.4832,
+          "reference_price": 259.43,
           "retained": false
         }
       }
@@ -226,45 +226,45 @@
       "tv_symbol": "NASDAQ:ARM",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 155.53,
       "high": 156,
       "low": 148.7,
-      "close": 154.04,
-      "price": 154.04,
-      "daily_return_pct": 0.12349691257718409,
-      "weekly_return_pct": -4.554185513352745,
-      "monthly_return_pct": -10.086388045762318,
-      "ytd_return_pct": 36.523974120358055,
+      "close": 153.43,
+      "price": 153.43,
+      "daily_return_pct": -0.2729931751706126,
+      "weekly_return_pct": -4.932151930107182,
+      "monthly_return_pct": -10.442446883025909,
+      "ytd_return_pct": 35.98333776477888,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 154.04,
+          "reference_price": 153.43,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 154.04,
+          "reference_price": 153.43,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 154.04,
+          "reference_price": 153.43,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 154.04,
+          "reference_price": 153.43,
           "retained": false
         }
       }
@@ -279,45 +279,45 @@
       "tv_symbol": "NASDAQ:ASML",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 1346.24,
       "high": 1353.6,
       "low": 1324.0611,
-      "close": 1331.27,
-      "price": 1331.27,
-      "daily_return_pct": -0.17246938668386022,
-      "weekly_return_pct": 0.5984811274417254,
-      "monthly_return_pct": 1.1503422914149721,
-      "ytd_return_pct": 17.420794524414337,
+      "close": 1329.57,
+      "price": 1329.57,
+      "daily_return_pct": -0.2999467594501976,
+      "weekly_return_pct": 0.47001926927872656,
+      "monthly_return_pct": 1.0211757197237223,
+      "ytd_return_pct": 17.270850973751052,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1331.27,
+          "reference_price": 1329.57,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1331.27,
+          "reference_price": 1329.57,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1331.27,
+          "reference_price": 1329.57,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1331.27,
+          "reference_price": 1329.57,
           "retained": false
         }
       }
@@ -332,45 +332,45 @@
       "tv_symbol": "NYSE:AXP",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 308.81,
       "high": 311.21,
       "low": 302.405,
-      "close": 310.23,
-      "price": 310.23,
-      "daily_return_pct": 0.5836008170411475,
-      "weekly_return_pct": 0.38506342221071627,
-      "monthly_return_pct": -1.779325629254394,
-      "ytd_return_pct": -16.04059539918809,
+      "close": 309.88,
+      "price": 309.88,
+      "daily_return_pct": 0.47012288039425104,
+      "weekly_return_pct": 0.27180947450167453,
+      "monthly_return_pct": -1.8901377236029846,
+      "ytd_return_pct": -16.13531799729364,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 310.23,
+          "reference_price": 309.88,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 310.23,
+          "reference_price": 309.88,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 310.23,
+          "reference_price": 309.88,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 310.23,
+          "reference_price": 309.88,
           "retained": false
         }
       }
@@ -385,45 +385,45 @@
       "tv_symbol": "NYSE:BAC",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 46.8,
       "high": 46.81,
       "low": 45.96,
-      "close": 46.48,
-      "price": 46.48,
-      "daily_return_pct": -0.1289213579716422,
-      "weekly_return_pct": -0.6837606837606843,
-      "monthly_return_pct": -4.440789473684218,
-      "ytd_return_pct": -15.536979829184089,
+      "close": 46.54,
+      "price": 46.54,
+      "daily_return_pct": 0,
+      "weekly_return_pct": -0.5555555555555514,
+      "monthly_return_pct": -4.317434210526319,
+      "ytd_return_pct": -15.427948391786302,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 46.48,
+          "reference_price": 46.54,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 46.48,
+          "reference_price": 46.54,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 46.48,
+          "reference_price": 46.54,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 46.48,
+          "reference_price": 46.54,
           "retained": false
         }
       }
@@ -438,45 +438,45 @@
       "tv_symbol": "NYSE:BRK.B",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 576.5,
       "high": 578.5,
       "low": 573.8001,
-      "close": 577.55,
-      "price": 577.55,
-      "daily_return_pct": 0.22037898243908896,
-      "weekly_return_pct": -0.7560787009193385,
-      "monthly_return_pct": 0.5974360760816467,
-      "ytd_return_pct": 15.288645800063872,
+      "close": 577.37,
+      "price": 577.37,
+      "daily_return_pct": 0.18914416603040743,
+      "weekly_return_pct": -0.7870091932296659,
+      "monthly_return_pct": 0.5660837455584198,
+      "ytd_return_pct": 15.252714787607799,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 577.55,
+          "reference_price": 577.37,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 577.55,
+          "reference_price": 577.37,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 577.55,
+          "reference_price": 577.37,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 577.55,
+          "reference_price": 577.37,
           "retained": false
         }
       }
@@ -491,45 +491,45 @@
       "tv_symbol": "NASDAQ:COST",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 1092.78,
       "high": 1094.99,
       "low": 1082.82,
-      "close": 1084.92,
-      "price": 1084.92,
-      "daily_return_pct": -1.0768375078642825,
-      "weekly_return_pct": -1.8207485701874946,
-      "monthly_return_pct": 0.4806757244866823,
-      "ytd_return_pct": 25.986483034117573,
+      "close": 1085.86,
+      "price": 1085.86,
+      "daily_return_pct": -0.9911281719292915,
+      "weekly_return_pct": -1.7356837761529051,
+      "monthly_return_pct": 0.5677345262241377,
+      "ytd_return_pct": 26.09564066237777,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1084.92,
+          "reference_price": 1085.86,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1084.92,
+          "reference_price": 1085.86,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1084.92,
+          "reference_price": 1085.86,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1084.92,
+          "reference_price": 1085.86,
           "retained": false
         }
       }
@@ -544,45 +544,45 @@
       "tv_symbol": "NYSE:CRM",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 181.37,
       "high": 186.47,
       "low": 180.6,
-      "close": 183.57,
-      "price": 183.57,
-      "daily_return_pct": 1.8644914266688781,
-      "weekly_return_pct": 1.8531875936303632,
-      "monthly_return_pct": -5.16119032858029,
-      "ytd_return_pct": -30.728301886792455,
+      "close": 183.38,
+      "price": 183.38,
+      "daily_return_pct": 1.7590588757560552,
+      "weekly_return_pct": 1.7477667424957033,
+      "monthly_return_pct": -5.259351105600334,
+      "ytd_return_pct": -30.8,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 183.57,
+          "reference_price": 183.38,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 183.57,
+          "reference_price": 183.38,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 183.57,
+          "reference_price": 183.38,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 183.57,
+          "reference_price": 183.38,
           "retained": false
         }
       }
@@ -597,45 +597,45 @@
       "tv_symbol": "NASDAQ:CRML",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 2.64,
       "high": 2.65,
       "low": 2.342,
-      "close": 2.385,
-      "price": 2.385,
-      "daily_return_pct": -8.620689655172416,
-      "weekly_return_pct": -20.500000000000007,
-      "monthly_return_pct": -20.764119601328908,
-      "ytd_return_pct": -66.40845070422536,
+      "close": 2.38,
+      "price": 2.38,
+      "daily_return_pct": -8.812260536398467,
+      "weekly_return_pct": -20.666666666666668,
+      "monthly_return_pct": -20.930232558139533,
+      "ytd_return_pct": -66.47887323943662,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2.385,
+          "reference_price": 2.38,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2.385,
+          "reference_price": 2.38,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2.385,
+          "reference_price": 2.38,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2.385,
+          "reference_price": 2.38,
           "retained": false
         }
       }
@@ -650,45 +650,45 @@
       "tv_symbol": "NASDAQ:CRWD",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 247.69,
       "high": 264.08,
       "low": 246.732,
-      "close": 255.65,
-      "price": 255.65,
-      "daily_return_pct": 4.1471462907891015,
-      "weekly_return_pct": -4.361976731136133,
-      "monthly_return_pct": 8.676245536473386,
-      "ytd_return_pct": 115.73839662447257,
+      "close": 257.23,
+      "price": 257.23,
+      "daily_return_pct": 4.790809467552051,
+      "weekly_return_pct": -3.770902697242896,
+      "monthly_return_pct": 9.347900017003914,
+      "ytd_return_pct": 117.07172995780593,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 255.65,
+          "reference_price": 257.23,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 255.65,
+          "reference_price": 257.23,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 255.65,
+          "reference_price": 257.23,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 255.65,
+          "reference_price": 257.23,
           "retained": false
         }
       }
@@ -703,45 +703,45 @@
       "tv_symbol": "NYSE:CVX",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 213,
       "high": 213.51,
       "low": 211.49,
-      "close": 212.86,
-      "price": 212.86,
-      "daily_return_pct": 0.39618903876992895,
-      "weekly_return_pct": 0.2590551551975938,
-      "monthly_return_pct": 0.41039671682626755,
-      "ytd_return_pct": 39.88762198928796,
+      "close": 212.45,
+      "price": 212.45,
+      "daily_return_pct": 0.20281105556078596,
+      "weekly_return_pct": 0.06594131223210699,
+      "monthly_return_pct": 0.21699136751732606,
+      "ytd_return_pct": 39.61817763611869,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 212.86,
+          "reference_price": 212.45,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 212.86,
+          "reference_price": 212.45,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 212.86,
+          "reference_price": 212.45,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 212.86,
+          "reference_price": 212.45,
           "retained": false
         }
       }
@@ -756,45 +756,45 @@
       "tv_symbol": "NASDAQ:DDOG",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 175,
       "high": 195.22,
       "low": 175,
-      "close": 189.35,
-      "price": 189.35,
-      "daily_return_pct": 8.423041685753557,
-      "weekly_return_pct": 1.506379328830279,
-      "monthly_return_pct": 10.821725389207526,
-      "ytd_return_pct": 37.959927140255004,
+      "close": 188.88,
+      "price": 188.88,
+      "daily_return_pct": 8.153916628492905,
+      "weekly_return_pct": 1.2544226439369592,
+      "monthly_return_pct": 10.546646377150873,
+      "ytd_return_pct": 37.61748633879781,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 189.35,
+          "reference_price": 188.88,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 189.35,
+          "reference_price": 188.88,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 189.35,
+          "reference_price": 188.88,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 189.35,
+          "reference_price": 188.88,
           "retained": false
         }
       }
@@ -809,45 +809,45 @@
       "tv_symbol": "NYSE:DELL",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 336.23,
       "high": 345.28,
       "low": 331.1201,
-      "close": 343.15,
-      "price": 343.15,
-      "daily_return_pct": 2.696474531633444,
-      "weekly_return_pct": -3.3842948447222563,
-      "monthly_return_pct": 4.491473812423873,
-      "ytd_return_pct": 167.25077881619933,
+      "close": 341.99,
+      "price": 341.99,
+      "daily_return_pct": 2.349314658526373,
+      "weekly_return_pct": -3.7108990061097518,
+      "monthly_return_pct": 4.138246041412922,
+      "ytd_return_pct": 166.34735202492212,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 343.15,
+          "reference_price": 341.99,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 343.15,
+          "reference_price": 341.99,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 343.15,
+          "reference_price": 341.99,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 343.15,
+          "reference_price": 341.99,
           "retained": false
         }
       }
@@ -862,45 +862,45 @@
       "tv_symbol": "NYSE:DIS",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 133.5,
       "high": 133.76,
       "low": 132.5,
-      "close": 133.03,
-      "price": 133.03,
-      "daily_return_pct": 0.06769971415676501,
-      "weekly_return_pct": 2.3071598861801124,
-      "monthly_return_pct": 3.4528345905591395,
-      "ytd_return_pct": 17.269040902679833,
+      "close": 133.07,
+      "price": 133.07,
+      "daily_return_pct": 0.09778847600420901,
+      "weekly_return_pct": 2.3379220179958407,
+      "monthly_return_pct": 3.483941208492099,
+      "ytd_return_pct": 17.304301833568402,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 133.03,
+          "reference_price": 133.07,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 133.03,
+          "reference_price": 133.07,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 133.03,
+          "reference_price": 133.07,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 133.03,
+          "reference_price": 133.07,
           "retained": false
         }
       }
@@ -915,45 +915,45 @@
       "tv_symbol": "NASDAQ:DPZ",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 362.32,
       "high": 365.82,
       "low": 359.73,
-      "close": 363.39,
-      "price": 363.39,
-      "daily_return_pct": 0.041295011562596975,
-      "weekly_return_pct": 1.5907184791724902,
-      "monthly_return_pct": 3.855387253501003,
-      "ytd_return_pct": -12.79337652987761,
+      "close": 363.31,
+      "price": 363.31,
+      "daily_return_pct": 0.019271005395879632,
+      "weekly_return_pct": 1.568353368744762,
+      "monthly_return_pct": 3.832523578165197,
+      "ytd_return_pct": -12.812574994000476,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 363.39,
+          "reference_price": 363.31,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 363.39,
+          "reference_price": 363.31,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 363.39,
+          "reference_price": 363.31,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 363.39,
+          "reference_price": 363.31,
           "retained": false
         }
       }
@@ -968,45 +968,45 @@
       "tv_symbol": "NASDAQ:GOOG",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 286.39,
       "high": 286.39,
-      "low": 279.851,
-      "close": 281.12,
-      "price": 281.12,
-      "daily_return_pct": -1.0071131769842994,
-      "weekly_return_pct": -0.22360248447204806,
-      "monthly_return_pct": -3.653437521420238,
-      "ytd_return_pct": -11.483359047828953,
+      "low": 279.84,
+      "close": 280.06,
+      "price": 280.06,
+      "daily_return_pct": -1.3803788999225353,
+      "weekly_return_pct": -0.5998225377107357,
+      "monthly_return_pct": -4.016724929741576,
+      "ytd_return_pct": -11.817122705374846,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 281.12,
+          "reference_price": 280.06,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 281.12,
+          "reference_price": 280.06,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 281.12,
+          "reference_price": 280.06,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 281.12,
+          "reference_price": 280.06,
           "retained": false
         }
       }
@@ -1021,45 +1021,45 @@
       "tv_symbol": "NYSE:GS",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 808.91,
       "high": 809.1,
       "low": 791.2457,
-      "close": 804.79,
-      "price": 804.79,
-      "daily_return_pct": 0.4104803493449737,
-      "weekly_return_pct": -1.79499694935937,
-      "monthly_return_pct": -3.09922579557632,
-      "ytd_return_pct": -8.960407239819009,
+      "close": 806.23,
+      "price": 806.23,
+      "daily_return_pct": 0.5901434809731775,
+      "weekly_return_pct": -1.619280048810248,
+      "monthly_return_pct": -2.9258425342853305,
+      "ytd_return_pct": -8.797511312217193,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 804.79,
+          "reference_price": 806.23,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 804.79,
+          "reference_price": 806.23,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 804.79,
+          "reference_price": 806.23,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 804.79,
+          "reference_price": 806.23,
           "retained": false
         }
       }
@@ -1074,45 +1074,45 @@
       "tv_symbol": "NYSE:IBM",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 268.85,
-      "high": 286.7399,
+      "high": 286.91,
       "low": 267.64,
-      "close": 286.59,
-      "price": 286.59,
-      "daily_return_pct": 6.904655326768126,
-      "weekly_return_pct": 5.905177192269303,
-      "monthly_return_pct": 16.861034089055604,
-      "ytd_return_pct": -3.6866514316440475,
+      "close": 286.19,
+      "price": 286.19,
+      "daily_return_pct": 6.755446135481952,
+      "weekly_return_pct": 5.757362994715636,
+      "monthly_return_pct": 16.697928559778173,
+      "ytd_return_pct": -3.8210781018954174,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 286.59,
+          "reference_price": 286.19,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 286.59,
+          "reference_price": 286.19,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 286.59,
+          "reference_price": 286.19,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 286.59,
+          "reference_price": 286.19,
           "retained": false
         }
       }
@@ -1127,45 +1127,45 @@
       "tv_symbol": "NASDAQ:INTC",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 56.17,
       "high": 56.376,
       "low": 54.08,
-      "close": 55.16,
-      "price": 55.16,
-      "daily_return_pct": -0.8626887131560099,
-      "weekly_return_pct": -5.725517005640064,
-      "monthly_return_pct": -6.824324324324335,
-      "ytd_return_pct": 46.04183214191155,
+      "close": 55.35,
+      "price": 55.35,
+      "daily_return_pct": -0.5212077641984169,
+      "weekly_return_pct": -5.400786190394799,
+      "monthly_return_pct": -6.50337837837838,
+      "ytd_return_pct": 46.54487688641778,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 55.16,
+          "reference_price": 55.35,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 55.16,
+          "reference_price": 55.35,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 55.16,
+          "reference_price": 55.35,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 55.16,
+          "reference_price": 55.35,
           "retained": false
         }
       }
@@ -1180,45 +1180,45 @@
       "tv_symbol": "NYSE:JNJ",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 265.31,
       "high": 270.77,
       "low": 265.012,
-      "close": 268.265,
-      "price": 268.265,
-      "daily_return_pct": 0.13250718524876315,
-      "weekly_return_pct": -0.009318275000944539,
-      "monthly_return_pct": -0.9946117508119255,
-      "ytd_return_pct": 29.709409148051442,
+      "close": 267.84,
+      "price": 267.84,
+      "daily_return_pct": -0.026128177373017064,
+      "weekly_return_pct": -0.16772895001678984,
+      "monthly_return_pct": -1.1514614703277253,
+      "ytd_return_pct": 29.503916449086155,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 268.265,
+          "reference_price": 267.84,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 268.265,
+          "reference_price": 267.84,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 268.265,
+          "reference_price": 267.84,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 268.265,
+          "reference_price": 267.84,
           "retained": false
         }
       }
@@ -1233,45 +1233,45 @@
       "tv_symbol": "NYSE:JPM",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 315.52,
       "high": 315.6,
       "low": 305.38,
-      "close": 311.64,
-      "price": 311.64,
-      "daily_return_pct": -0.9975220789122519,
-      "weekly_return_pct": -1.9537517697027014,
-      "monthly_return_pct": -3.310477490614631,
-      "ytd_return_pct": -3.3674418604651204,
+      "close": 311.53,
+      "price": 311.53,
+      "daily_return_pct": -1.032467119893259,
+      "weekly_return_pct": -1.9883592889728015,
+      "monthly_return_pct": -3.344606124538497,
+      "ytd_return_pct": -3.4015503875969078,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 311.64,
+          "reference_price": 311.53,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 311.64,
+          "reference_price": 311.53,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 311.64,
+          "reference_price": 311.53,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 311.64,
+          "reference_price": 311.53,
           "retained": false
         }
       }
@@ -1286,45 +1286,45 @@
       "tv_symbol": "NYSE:KO",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 95.78,
-      "high": 97.12,
+      "high": 97.18,
       "low": 95.66,
-      "close": 97.045,
-      "price": 97.045,
-      "daily_return_pct": 0.7317832675939363,
-      "weekly_return_pct": 1.3842457166736344,
-      "monthly_return_pct": 1.1517615176151803,
-      "ytd_return_pct": 38.93342877594848,
+      "close": 97.05,
+      "price": 97.05,
+      "daily_return_pct": 0.736973219846371,
+      "weekly_return_pct": 1.3894692854157942,
+      "monthly_return_pct": 1.1569731081926198,
+      "ytd_return_pct": 38.94058697208305,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 97.045,
+          "reference_price": 97.05,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 97.045,
+          "reference_price": 97.05,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 97.045,
+          "reference_price": 97.05,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 97.045,
+          "reference_price": 97.05,
           "retained": false
         }
       }
@@ -1339,45 +1339,45 @@
       "tv_symbol": "NYSE:LLY",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 1429.95,
       "high": 1451.2599,
-      "low": 1425.55,
-      "close": 1425.88,
-      "price": 1425.88,
-      "daily_return_pct": -0.1862040964901126,
-      "weekly_return_pct": 0.12710049365552065,
-      "monthly_return_pct": 2.263468931091871,
-      "ytd_return_pct": 32.467484206614635,
+      "low": 1421.755,
+      "close": 1424.1,
+      "price": 1424.1,
+      "daily_return_pct": -0.31080683775043433,
+      "weekly_return_pct": 0.0021066380163877276,
+      "monthly_return_pct": 2.1358081358655094,
+      "ytd_return_pct": 32.302118171683375,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1425.88,
+          "reference_price": 1424.1,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1425.88,
+          "reference_price": 1424.1,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1425.88,
+          "reference_price": 1424.1,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1425.88,
+          "reference_price": 1424.1,
           "retained": false
         }
       }
@@ -1392,45 +1392,45 @@
       "tv_symbol": "NYSE:LMT",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 615.04,
-      "high": 623.87,
+      "high": 624.05,
       "low": 613.29,
-      "close": 623.68,
-      "price": 623.68,
-      "daily_return_pct": 0.8799171842650009,
-      "weekly_return_pct": -0.5469534850345336,
-      "monthly_return_pct": 2.1337918611315767,
-      "ytd_return_pct": 29.059493016037237,
+      "close": 623.01,
+      "price": 623.01,
+      "daily_return_pct": 0.7715450310558977,
+      "weekly_return_pct": -0.6537927955223203,
+      "monthly_return_pct": 2.02407270940801,
+      "ytd_return_pct": 28.92084842214175,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 623.68,
+          "reference_price": 623.01,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 623.68,
+          "reference_price": 623.01,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 623.68,
+          "reference_price": 623.01,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 623.68,
+          "reference_price": 623.01,
           "retained": false
         }
       }
@@ -1445,45 +1445,45 @@
       "tv_symbol": "NYSE:MA",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 674.5,
-      "high": 678.56,
+      "high": 678.9,
       "low": 672,
-      "close": 678.4112,
-      "price": 678.4112,
-      "daily_return_pct": 0.5724112371210516,
-      "weekly_return_pct": 1.5494416669161548,
-      "monthly_return_pct": 2.2057640447745492,
-      "ytd_return_pct": 18.871440836852337,
+      "close": 677.43,
+      "price": 677.43,
+      "daily_return_pct": 0.4269513008672442,
+      "weekly_return_pct": 1.4025686315600403,
+      "monthly_return_pct": 2.057941756933873,
+      "ytd_return_pct": 18.699514639659355,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 678.4112,
+          "reference_price": 677.43,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 678.4112,
+          "reference_price": 677.43,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 678.4112,
+          "reference_price": 677.43,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 678.4112,
+          "reference_price": 677.43,
           "retained": false
         }
       }
@@ -1498,45 +1498,45 @@
       "tv_symbol": "NYSE:MCD",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 283.51,
       "high": 283.67,
       "low": 281.22,
-      "close": 283.36,
-      "price": 283.36,
-      "daily_return_pct": -0.24993839546589908,
-      "weekly_return_pct": -0.4496908375491754,
-      "monthly_return_pct": 1.7742978234322238,
-      "ytd_return_pct": -7.183333879262343,
+      "close": 283.35,
+      "price": 283.35,
+      "daily_return_pct": -0.253458654556965,
+      "weekly_return_pct": -0.4532040472175252,
+      "monthly_return_pct": 1.7707061274333764,
+      "ytd_return_pct": -7.1866094533066915,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 283.36,
+          "reference_price": 283.35,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 283.36,
+          "reference_price": 283.35,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 283.36,
+          "reference_price": 283.35,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 283.36,
+          "reference_price": 283.35,
           "retained": false
         }
       }
@@ -1551,45 +1551,45 @@
       "tv_symbol": "NASDAQ:MDLN",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 39.57,
       "high": 40.26,
       "low": 39.48,
-      "close": 39.94,
-      "price": 39.94,
-      "daily_return_pct": 0.6045340050377704,
-      "weekly_return_pct": 1.96579014551952,
-      "monthly_return_pct": -0.7455268389662133,
-      "ytd_return_pct": -4.7005487950369815,
+      "close": 39.9,
+      "price": 39.9,
+      "daily_return_pct": 0.5037783375314754,
+      "weekly_return_pct": 1.863671176921105,
+      "monthly_return_pct": -0.8449304174950382,
+      "ytd_return_pct": -4.795991410164635,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 39.94,
+          "reference_price": 39.9,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 39.94,
+          "reference_price": 39.9,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 39.94,
+          "reference_price": 39.9,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 39.94,
+          "reference_price": 39.9,
           "retained": false
         }
       }
@@ -1604,45 +1604,45 @@
       "tv_symbol": "NASDAQ:META",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 659.965,
       "high": 669.2999,
       "low": 655.2,
-      "close": 661.825,
-      "price": 661.825,
-      "daily_return_pct": 1.7253304641869078,
-      "weekly_return_pct": 5.773533642320601,
-      "monthly_return_pct": 4.476139359401396,
-      "ytd_return_pct": -0.13580293485231087,
+      "close": 660.62,
+      "price": 660.62,
+      "daily_return_pct": 1.5401168152474611,
+      "weekly_return_pct": 5.580949336742841,
+      "monthly_return_pct": 4.285917249435645,
+      "ytd_return_pct": -0.3176279754045823,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 661.825,
+          "reference_price": 660.62,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 661.825,
+          "reference_price": 660.62,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 661.825,
+          "reference_price": 660.62,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 661.825,
+          "reference_price": 660.62,
           "retained": false
         }
       }
@@ -1657,45 +1657,45 @@
       "tv_symbol": "NASDAQ:MSFT",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 461.885,
-      "high": 477.7,
+      "high": 477.83,
       "low": 460.69,
-      "close": 476.35,
-      "price": 476.35,
-      "daily_return_pct": 3.877270645702953,
-      "weekly_return_pct": 5.8555555555555605,
-      "monthly_return_pct": -2.2270114942528667,
-      "ytd_return_pct": -1.658804463391717,
+      "close": 476.88,
+      "price": 476.88,
+      "daily_return_pct": 3.9928473297424603,
+      "weekly_return_pct": 5.973333333333333,
+      "monthly_return_pct": -2.11822660098522,
+      "ytd_return_pct": -1.5493873674866059,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 476.35,
+          "reference_price": 476.88,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 476.35,
+          "reference_price": 476.88,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 476.35,
+          "reference_price": 476.88,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 476.35,
+          "reference_price": 476.88,
           "retained": false
         }
       }
@@ -1710,45 +1710,45 @@
       "tv_symbol": "NASDAQ:MU",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 682.305,
       "high": 688.56,
       "low": 658.35,
-      "close": 670.2,
-      "price": 670.2,
-      "daily_return_pct": -1.1679348787825103,
-      "weekly_return_pct": -7.823073114375309,
-      "monthly_return_pct": -2.9342757002577975,
-      "ytd_return_pct": 127.09021601016521,
+      "close": 665.15,
+      "price": 665.15,
+      "daily_return_pct": -1.9126408305314733,
+      "weekly_return_pct": -8.517632172525728,
+      "monthly_return_pct": -3.665672160588602,
+      "ytd_return_pct": 125.37907666243117,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 670.2,
+          "reference_price": 665.15,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 670.2,
+          "reference_price": 665.15,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 670.2,
+          "reference_price": 665.15,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 670.2,
+          "reference_price": 665.15,
           "retained": false
         }
       }
@@ -1763,45 +1763,45 @@
       "tv_symbol": "NYSE:NET",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 365.5,
       "high": 386.98,
       "low": 362.31,
-      "close": 379.045,
-      "price": 379.045,
-      "daily_return_pct": 4.6218603367375115,
-      "weekly_return_pct": -1.2929350798156234,
-      "monthly_return_pct": 14.256217030896764,
-      "ytd_return_pct": 90.57063851181498,
+      "close": 376,
+      "price": 376,
+      "daily_return_pct": 3.7813966326248933,
+      "weekly_return_pct": -2.0858831801255153,
+      "monthly_return_pct": 13.33835719668425,
+      "ytd_return_pct": 89.03971845148315,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 379.045,
+          "reference_price": 376,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 379.045,
+          "reference_price": 376,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 379.045,
+          "reference_price": 376,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 379.045,
+          "reference_price": 376,
           "retained": false
         }
       }
@@ -1816,45 +1816,45 @@
       "tv_symbol": "NASDAQ:NFLX",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 59.18,
       "high": 60.68,
       "low": 58.79,
-      "close": 59.535,
-      "price": 59.535,
-      "daily_return_pct": 0.9409969481180056,
-      "weekly_return_pct": 2.681959296309072,
-      "monthly_return_pct": -3.3208834037025037,
-      "ytd_return_pct": -36.752363752257516,
+      "close": 59.46,
+      "price": 59.46,
+      "daily_return_pct": 0.8138351983723363,
+      "weekly_return_pct": 2.5526043463263264,
+      "monthly_return_pct": -3.442676193569336,
+      "ytd_return_pct": -36.8320407946457,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 59.535,
+          "reference_price": 59.46,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 59.535,
+          "reference_price": 59.46,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 59.535,
+          "reference_price": 59.46,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 59.535,
+          "reference_price": 59.46,
           "retained": false
         }
       }
@@ -1869,45 +1869,45 @@
       "tv_symbol": "NYSE:NKE",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 34.14,
       "high": 34.54,
       "low": 33.88,
-      "close": 34.435,
-      "price": 34.435,
-      "daily_return_pct": 0.7165837964317185,
-      "weekly_return_pct": -0.8779504893494522,
-      "monthly_return_pct": -5.059277639922803,
-      "ytd_return_pct": -46.1953125,
+      "close": 34.38,
+      "price": 34.38,
+      "daily_return_pct": 0.555718046212357,
+      "weekly_return_pct": -1.0362694300518118,
+      "monthly_return_pct": -5.210918114143922,
+      "ytd_return_pct": -46.28124999999999,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 34.435,
+          "reference_price": 34.38,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 34.435,
+          "reference_price": 34.38,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 34.435,
+          "reference_price": 34.38,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 34.435,
+          "reference_price": 34.38,
           "retained": false
         }
       }
@@ -1922,45 +1922,45 @@
       "tv_symbol": "NYSE:NOW",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 83.75,
       "high": 87.42,
       "low": 83.39,
-      "close": 86.02,
-      "price": 86.02,
-      "daily_return_pct": 3.0303030303030316,
-      "weekly_return_pct": 1.847028179019657,
-      "monthly_return_pct": -5.1389501543890725,
-      "ytd_return_pct": -43.839822315129354,
+      "close": 86.17,
+      "price": 86.17,
+      "daily_return_pct": 3.2099652653012423,
+      "weekly_return_pct": 2.0246270423869386,
+      "monthly_return_pct": -4.973533303925898,
+      "ytd_return_pct": -43.70917167494121,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 86.02,
+          "reference_price": 86.17,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 86.02,
+          "reference_price": 86.17,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 86.02,
+          "reference_price": 86.17,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 86.02,
+          "reference_price": 86.17,
           "retained": false
         }
       }
@@ -1975,45 +1975,45 @@
       "tv_symbol": "NASDAQ:NVDA",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 130.77,
       "high": 132.93,
       "low": 128.75,
-      "close": 130.04,
-      "price": 130.04,
-      "daily_return_pct": -0.6342171620692385,
-      "weekly_return_pct": -6.317988617534767,
-      "monthly_return_pct": -14.755817764667334,
-      "ytd_return_pct": -31.498406510917384,
+      "close": 129.86,
+      "price": 129.86,
+      "daily_return_pct": -0.771758233361344,
+      "weekly_return_pct": -6.447662272170584,
+      "monthly_return_pct": -14.873811864962306,
+      "ytd_return_pct": -31.593225695999152,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 130.04,
+          "reference_price": 129.86,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 130.04,
+          "reference_price": 129.86,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 130.04,
+          "reference_price": 129.86,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 130.04,
+          "reference_price": 129.86,
           "retained": false
         }
       }
@@ -2028,45 +2028,45 @@
       "tv_symbol": "NYSE:NVO",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 40.8,
       "high": 41.355,
-      "low": 40.78,
-      "close": 40.9036,
-      "price": 40.9036,
-      "daily_return_pct": -0.015644096797847215,
-      "weekly_return_pct": -0.7916565607567295,
-      "monthly_return_pct": -0.5746232377248499,
-      "ytd_return_pct": -20.744816895950404,
+      "low": 40.72,
+      "close": 40.74,
+      "price": 40.74,
+      "daily_return_pct": -0.4155463211928492,
+      "weekly_return_pct": -1.188455008488952,
+      "monthly_return_pct": -0.9722897423432149,
+      "ytd_return_pct": -21.06180972679713,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 40.9036,
+          "reference_price": 40.74,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 40.9036,
+          "reference_price": 40.74,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 40.9036,
+          "reference_price": 40.74,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 40.9036,
+          "reference_price": 40.74,
           "retained": false
         }
       }
@@ -2081,45 +2081,45 @@
       "tv_symbol": "NYSE:ORCL",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 95.28,
       "high": 97.98,
       "low": 93.9301,
-      "close": 97.4614,
-      "price": 97.4614,
-      "daily_return_pct": 2.807383966244726,
-      "weekly_return_pct": -0.06009023789991636,
-      "monthly_return_pct": -11.751720391162621,
-      "ytd_return_pct": -50.64495872790804,
+      "close": 97.18,
+      "price": 97.18,
+      "daily_return_pct": 2.510548523206761,
+      "weekly_return_pct": -0.34864643150121943,
+      "monthly_return_pct": -12.006519377037298,
+      "ytd_return_pct": -50.787461386539725,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 97.4614,
+          "reference_price": 97.18,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 97.4614,
+          "reference_price": 97.18,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 97.4614,
+          "reference_price": 97.18,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 97.4614,
+          "reference_price": 97.18,
           "retained": false
         }
       }
@@ -2134,45 +2134,45 @@
       "tv_symbol": "NYSE:PATH",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 10.31,
       "high": 10.751,
       "low": 10.24,
-      "close": 10.435,
-      "price": 10.435,
-      "daily_return_pct": 1.1143410852713198,
-      "weekly_return_pct": -0.047892720306503885,
-      "monthly_return_pct": -13.688999172870137,
-      "ytd_return_pct": -36.75757575757576,
+      "close": 10.35,
+      "price": 10.35,
+      "daily_return_pct": 0.29069767441859845,
+      "weekly_return_pct": -0.86206896551724,
+      "monthly_return_pct": -14.392059553349878,
+      "ytd_return_pct": -37.27272727272727,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 10.435,
+          "reference_price": 10.35,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 10.435,
+          "reference_price": 10.35,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 10.435,
+          "reference_price": 10.35,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 10.435,
+          "reference_price": 10.35,
           "retained": false
         }
       }
@@ -2187,45 +2187,45 @@
       "tv_symbol": "NASDAQ:PAYP",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 12.64,
       "high": 13.1,
       "low": 12.57,
-      "close": 12.895,
-      "price": 12.895,
-      "daily_return_pct": 1.9367588932806261,
-      "weekly_return_pct": -1.1119631901840459,
-      "monthly_return_pct": -3.624813153961145,
-      "ytd_return_pct": -32.13157894736842,
+      "close": 12.88,
+      "price": 12.88,
+      "daily_return_pct": 1.8181818181818215,
+      "weekly_return_pct": -1.2269938650306624,
+      "monthly_return_pct": -3.736920777279521,
+      "ytd_return_pct": -32.210526315789465,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 12.895,
+          "reference_price": 12.88,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 12.895,
+          "reference_price": 12.88,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 12.895,
+          "reference_price": 12.88,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 12.895,
+          "reference_price": 12.88,
           "retained": false
         }
       }
@@ -2240,45 +2240,45 @@
       "tv_symbol": "NYSE:PG",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 175.62,
       "high": 177.5263,
       "low": 175.13,
-      "close": 177.17,
-      "price": 177.17,
-      "daily_return_pct": 0.22628274028397197,
-      "weekly_return_pct": 0.7334546281555561,
-      "monthly_return_pct": 2.4340888066604878,
-      "ytd_return_pct": 23.79987422262593,
+      "close": 177.08,
+      "price": 177.08,
+      "daily_return_pct": 0.17536912372008953,
+      "weekly_return_pct": 0.6822833750284382,
+      "monthly_return_pct": 2.3820536540240544,
+      "ytd_return_pct": 23.73698553560198,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 177.17,
+          "reference_price": 177.08,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 177.17,
+          "reference_price": 177.08,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 177.17,
+          "reference_price": 177.08,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 177.17,
+          "reference_price": 177.08,
           "retained": false
         }
       }
@@ -2293,45 +2293,45 @@
       "tv_symbol": "NASDAQ:QCOM",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 156.73,
       "high": 158.31,
       "low": 155.06,
-      "close": 156.8525,
-      "price": 156.8525,
-      "daily_return_pct": 0.5916116205989772,
-      "weekly_return_pct": -3.1595357164907125,
-      "monthly_return_pct": -8.128331283312832,
-      "ytd_return_pct": -9.75011219921979,
+      "close": 156.7,
+      "price": 156.7,
+      "daily_return_pct": 0.4938113255948065,
+      "weekly_return_pct": -3.253688954744712,
+      "monthly_return_pct": -8.21765360510748,
+      "ytd_return_pct": -9.837857742896933,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 156.8525,
+          "reference_price": 156.7,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 156.8525,
+          "reference_price": 156.7,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 156.8525,
+          "reference_price": 156.7,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 156.8525,
+          "reference_price": 156.7,
           "retained": false
         }
       }
@@ -2346,45 +2346,45 @@
       "tv_symbol": "NYSE:QSR",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 79.38,
       "high": 79.94,
       "low": 78.915,
-      "close": 79.64,
-      "price": 79.64,
-      "daily_return_pct": -0.7601246105918996,
-      "weekly_return_pct": -1.4478406137854247,
-      "monthly_return_pct": 4.50072169006693,
-      "ytd_return_pct": 17.083210820346963,
+      "close": 79.37,
+      "price": 79.37,
+      "daily_return_pct": -1.0965732087227358,
+      "weekly_return_pct": -1.7819576785051325,
+      "monthly_return_pct": 4.146437475396944,
+      "ytd_return_pct": 16.68626874448693,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 79.64,
+          "reference_price": 79.37,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 79.64,
+          "reference_price": 79.37,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 79.64,
+          "reference_price": 79.37,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 79.64,
+          "reference_price": 79.37,
           "retained": false
         }
       }
@@ -2399,45 +2399,45 @@
       "tv_symbol": "NYSE:RDDT",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 97.59,
       "high": 98.085,
       "low": 92.7101,
-      "close": 96.68,
-      "price": 96.68,
-      "daily_return_pct": 0.11390701045874874,
-      "weekly_return_pct": -0.7290276209056307,
-      "monthly_return_pct": 1.1297071129707243,
-      "ytd_return_pct": -58.35989318632095,
+      "close": 96.7,
+      "price": 96.7,
+      "daily_return_pct": 0.13461737599669635,
+      "weekly_return_pct": -0.7084916315843492,
+      "monthly_return_pct": 1.1506276150627706,
+      "ytd_return_pct": -58.3512791799466,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 96.68,
+          "reference_price": 96.7,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 96.68,
+          "reference_price": 96.7,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 96.68,
+          "reference_price": 96.7,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 96.68,
+          "reference_price": 96.7,
           "retained": false
         }
       }
@@ -2452,45 +2452,45 @@
       "tv_symbol": "NASDAQ:SKHY",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 127.57,
       "high": 129.6,
       "low": 125.58,
-      "close": 128.38,
-      "price": 128.38,
-      "daily_return_pct": 2.975856260527788,
-      "weekly_return_pct": -2.9776299879081,
-      "monthly_return_pct": 0.7217950729640685,
-      "ytd_return_pct": -24.48235294117647,
+      "close": 127.75,
+      "price": 127.75,
+      "daily_return_pct": 2.4705221785513745,
+      "weekly_return_pct": -3.4537484885126917,
+      "monthly_return_pct": 0.22752235995606956,
+      "ytd_return_pct": -24.852941176470587,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 128.38,
+          "reference_price": 127.75,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 128.38,
+          "reference_price": 127.75,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 128.38,
+          "reference_price": 127.75,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 128.38,
+          "reference_price": 127.75,
           "retained": false
         }
       }
@@ -2505,45 +2505,45 @@
       "tv_symbol": "NASDAQ:SMCI",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 23.255,
       "high": 23.29,
       "low": 20.7638,
-      "close": 22.365,
-      "price": 22.365,
-      "daily_return_pct": -3.09792027729636,
-      "weekly_return_pct": -8.825927435792916,
-      "monthly_return_pct": -5.9503784693019455,
-      "ytd_return_pct": -25.35046728971963,
+      "close": 22.34,
+      "price": 22.34,
+      "daily_return_pct": -3.2062391681109124,
+      "weekly_return_pct": -8.927843456991443,
+      "monthly_return_pct": -6.055508830950383,
+      "ytd_return_pct": -25.433911882510017,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 22.365,
+          "reference_price": 22.34,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 22.365,
+          "reference_price": 22.34,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 22.365,
+          "reference_price": 22.34,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 22.365,
+          "reference_price": 22.34,
           "retained": false
         }
       }
@@ -2558,45 +2558,45 @@
       "tv_symbol": "NASDAQ:SNDK",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 90.265,
       "high": 92.48,
       "low": 86.01,
-      "close": 90.455,
-      "price": 90.455,
-      "daily_return_pct": -0.412859187493119,
-      "weekly_return_pct": -11.716767519031814,
-      "monthly_return_pct": 0.6957586552376712,
-      "ytd_return_pct": 196.14896664620423,
+      "close": 89.6,
+      "price": 89.6,
+      "daily_return_pct": -1.3541781349774347,
+      "weekly_return_pct": -12.551239508100723,
+      "monthly_return_pct": -0.2560391851274674,
+      "ytd_return_pct": 193.34970329445466,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 90.455,
+          "reference_price": 89.6,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 90.455,
+          "reference_price": 89.6,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 90.455,
+          "reference_price": 89.6,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 90.455,
+          "reference_price": 89.6,
           "retained": false
         }
       }
@@ -2611,45 +2611,45 @@
       "tv_symbol": "NASDAQ:SPCX",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 128.465,
       "high": 135.6498,
       "low": 127.98,
-      "close": 135.3721,
-      "price": 135.3721,
-      "daily_return_pct": 5.59446177847114,
-      "weekly_return_pct": 2.5468525111733946,
-      "monthly_return_pct": -1.847375290023201,
-      "ytd_return_pct": -9.75193333333334,
+      "close": 135.125,
+      "price": 135.125,
+      "daily_return_pct": 5.401716068642755,
+      "weekly_return_pct": 2.3596697219907656,
+      "monthly_return_pct": -2.0265371229698284,
+      "ytd_return_pct": -9.916666666666666,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 135.3721,
+          "reference_price": 135.125,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 135.3721,
+          "reference_price": 135.125,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 135.3721,
+          "reference_price": 135.125,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 135.3721,
+          "reference_price": 135.125,
           "retained": false
         }
       }
@@ -2664,45 +2664,45 @@
       "tv_symbol": "NASDAQ:TSLA",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 360.03,
-      "high": 366.2402,
+      "high": 366.54,
       "low": 351.93,
-      "close": 364.775,
-      "price": 364.775,
-      "daily_return_pct": -0.9086710855156002,
-      "weekly_return_pct": -11.167661025203936,
-      "monthly_return_pct": -11.832596137577656,
-      "ytd_return_pct": -20.320008737439938,
+      "close": 364.7,
+      "price": 364.7,
+      "daily_return_pct": -0.9290448766706552,
+      "weekly_return_pct": -11.18957749908681,
+      "monthly_return_pct": -11.850723902061738,
+      "ytd_return_pct": -20.336391437308873,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 364.775,
+          "reference_price": 364.7,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 364.775,
+          "reference_price": 364.7,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 364.775,
+          "reference_price": 364.7,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 364.775,
+          "reference_price": 364.7,
           "retained": false
         }
       }
@@ -2717,45 +2717,45 @@
       "tv_symbol": "NYSE:TSM",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 343.35,
       "high": 347.65,
-      "low": 337.71,
-      "close": 338.8132,
-      "price": 338.8132,
-      "daily_return_pct": -0.5829812206572818,
-      "weekly_return_pct": -5.467704584135495,
-      "monthly_return_pct": -7.2684675808084975,
-      "ytd_return_pct": 8.600935957433162,
+      "low": 337.42,
+      "close": 337.64,
+      "price": 337.64,
+      "daily_return_pct": -0.9272300469483642,
+      "weekly_return_pct": -5.795039200915164,
+      "monthly_return_pct": -7.589566740564364,
+      "ytd_return_pct": 8.22488621065452,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 338.8132,
+          "reference_price": 337.64,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 338.8132,
+          "reference_price": 337.64,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 338.8132,
+          "reference_price": 337.64,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 338.8132,
+          "reference_price": 337.64,
           "retained": false
         }
       }
@@ -2770,45 +2770,45 @@
       "tv_symbol": "NYSE:U",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 51.7,
-      "high": 52.4,
+      "high": 52.49,
       "low": 50.2,
-      "close": 52.2,
-      "price": 52.2,
-      "daily_return_pct": 3.468780971258672,
-      "weekly_return_pct": 4.358256697321071,
-      "monthly_return_pct": 1.7147310989867548,
-      "ytd_return_pct": 15.486725663716813,
+      "close": 52.31,
+      "price": 52.31,
+      "daily_return_pct": 3.6868186323092154,
+      "weekly_return_pct": 4.578168732506995,
+      "monthly_return_pct": 1.9290724863600974,
+      "ytd_return_pct": 15.73008849557522,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 52.2,
+          "reference_price": 52.31,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 52.2,
+          "reference_price": 52.31,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 52.2,
+          "reference_price": 52.31,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 52.2,
+          "reference_price": 52.31,
           "retained": false
         }
       }
@@ -2823,45 +2823,45 @@
       "tv_symbol": "NYSE:V",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 433.4,
       "high": 437.55,
       "low": 432.24,
-      "close": 437.17,
-      "price": 437.17,
-      "daily_return_pct": 0.8326413875818833,
-      "weekly_return_pct": 1.438615216836436,
-      "monthly_return_pct": 1.9638483965014615,
-      "ytd_return_pct": 24.952125075027872,
+      "close": 437.47,
+      "price": 437.47,
+      "daily_return_pct": 0.9018359627271946,
+      "weekly_return_pct": 1.508225630554331,
+      "monthly_return_pct": 2.033819241982514,
+      "ytd_return_pct": 25.037871209306317,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 437.17,
+          "reference_price": 437.47,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 437.17,
+          "reference_price": 437.47,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 437.17,
+          "reference_price": 437.47,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 437.17,
+          "reference_price": 437.47,
           "retained": false
         }
       }
@@ -2876,45 +2876,45 @@
       "tv_symbol": "NASDAQ:WMT",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-08T21:00:24.796984+00:00",
+      "observed_at_utc": "2026-12-08T23:00:28.394965+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 125.27,
       "high": 126.75,
       "low": 124.87,
-      "close": 126.1301,
-      "price": 126.1301,
-      "daily_return_pct": 0.32620108176901047,
-      "weekly_return_pct": -0.49692331965920344,
-      "monthly_return_pct": -2.9992309467046083,
-      "ytd_return_pct": 13.197307606013016,
+      "close": 126.31,
+      "price": 126.31,
+      "daily_return_pct": 0.469296850143178,
+      "weekly_return_pct": -0.35500157778479235,
+      "monthly_return_pct": -2.8608782588633384,
+      "ytd_return_pct": 13.35876149876599,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 126.1301,
+          "reference_price": 126.31,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 126.1301,
+          "reference_price": 126.31,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 126.1301,
+          "reference_price": 126.31,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 126.1301,
+          "reference_price": 126.31,
           "retained": false
         }
       }
