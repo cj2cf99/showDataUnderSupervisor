@@ -1,7 +1,7 @@
 {
   "schema": "public-stock-market/1",
   "market": "JP",
-  "captured_at_utc": "2026-12-18T03:00:29.495159+00:00",
+  "captured_at_utc": "2026-12-18T05:00:29.467527+00:00",
   "quote_count": 68,
   "by_security_id": {
     "JP:1605.T": {
@@ -14,45 +14,45 @@
       "tv_symbol": "TSE:1605",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 3258,
-      "high": 3258,
+      "high": 3262,
       "low": 3223,
-      "close": 3244,
-      "price": 3244,
-      "daily_return_pct": 0.8079552517091362,
-      "weekly_return_pct": -3.56718192627824,
-      "monthly_return_pct": -4.588235294117647,
-      "ytd_return_pct": 2.853519340519975,
+      "close": 3253,
+      "price": 3253,
+      "daily_return_pct": 1.0876320696084525,
+      "weekly_return_pct": -3.2996432818073718,
+      "monthly_return_pct": -4.323529411764706,
+      "ytd_return_pct": 3.1388712745719722,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3244,
+          "reference_price": 3253,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3244,
+          "reference_price": 3253,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3244,
+          "reference_price": 3253,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3244,
+          "reference_price": 3253,
           "retained": false
         }
       }
@@ -67,45 +67,45 @@
       "tv_symbol": "TSE:1928",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 3150,
-      "high": 3189,
+      "high": 3198,
       "low": 3146,
-      "close": 3181,
-      "price": 3181,
-      "daily_return_pct": -0.12558869701726844,
-      "weekly_return_pct": -1.8209876543209875,
-      "monthly_return_pct": -7.850521436848204,
-      "ytd_return_pct": -9.912206173888418,
+      "close": 3197,
+      "price": 3197,
+      "daily_return_pct": 0.3767660910518053,
+      "weekly_return_pct": -1.3271604938271606,
+      "monthly_return_pct": -7.38702201622248,
+      "ytd_return_pct": -9.459076748796376,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3181,
+          "reference_price": 3197,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3181,
+          "reference_price": 3197,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3181,
+          "reference_price": 3197,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3181,
+          "reference_price": 3197,
           "retained": false
         }
       }
@@ -120,45 +120,45 @@
       "tv_symbol": "TSE:2212",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 4231,
       "high": 4259,
       "low": 4172,
-      "close": 4191,
-      "price": 4191,
-      "daily_return_pct": -1.7120075046904315,
-      "weekly_return_pct": -5.862533692722372,
-      "monthly_return_pct": -6.07350963693411,
-      "ytd_return_pct": 27.735446510210302,
+      "close": 4235,
+      "price": 4235,
+      "daily_return_pct": -0.6801125703564728,
+      "weekly_return_pct": -4.8742138364779874,
+      "monthly_return_pct": -5.087404751232631,
+      "ytd_return_pct": 29.076501066747944,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4191,
+          "reference_price": 4235,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4191,
+          "reference_price": 4235,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4191,
+          "reference_price": 4235,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4191,
+          "reference_price": 4235,
           "retained": false
         }
       }
@@ -173,45 +173,45 @@
       "tv_symbol": "TSE:2282",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 2000,
-      "high": 2003.5,
+      "high": 2005,
       "low": 1976.5,
-      "close": 1991,
-      "price": 1991,
-      "daily_return_pct": -0.49975012493753124,
-      "weekly_return_pct": -4.599904168663152,
-      "monthly_return_pct": -1.2400793650793651,
-      "ytd_return_pct": -8.906511213512267,
+      "close": 2002,
+      "price": 2002,
+      "daily_return_pct": 0.04997501249375312,
+      "weekly_return_pct": -4.072831816003833,
+      "monthly_return_pct": -0.6944444444444444,
+      "ytd_return_pct": -8.403232269940512,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1991,
+          "reference_price": 2002,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1991,
+          "reference_price": 2002,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1991,
+          "reference_price": 2002,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1991,
+          "reference_price": 2002,
           "retained": false
         }
       }
@@ -226,45 +226,45 @@
       "tv_symbol": "TSE:2502",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 1785,
       "high": 1791.5,
       "low": 1757.5,
-      "close": 1774,
-      "price": 1774,
-      "daily_return_pct": -1.0320781032078103,
-      "weekly_return_pct": -2.7145599122566493,
-      "monthly_return_pct": 1.284613188695404,
-      "ytd_return_pct": 7.450030284675954,
+      "close": 1786,
+      "price": 1786,
+      "daily_return_pct": -0.36262203626220363,
+      "weekly_return_pct": -2.056484782012613,
+      "monthly_return_pct": 1.9697402226662861,
+      "ytd_return_pct": 8.176862507571169,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1774,
+          "reference_price": 1786,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1774,
+          "reference_price": 1786,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1774,
+          "reference_price": 1786,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1774,
+          "reference_price": 1786,
           "retained": false
         }
       }
@@ -279,45 +279,45 @@
       "tv_symbol": "TSE:2503",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 3022,
-      "high": 3033,
+      "high": 3039,
       "low": 2976.5,
-      "close": 3019,
-      "price": 3019,
-      "daily_return_pct": -0.9839291571006887,
-      "weekly_return_pct": -3.6386849664857968,
-      "monthly_return_pct": -2.707057686110216,
-      "ytd_return_pct": 28.195329087048833,
+      "close": 3036,
+      "price": 3036,
+      "daily_return_pct": -0.42636930141029844,
+      "weekly_return_pct": -3.096074050430897,
+      "monthly_return_pct": -2.159200773445053,
+      "ytd_return_pct": 28.9171974522293,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3019,
+          "reference_price": 3036,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3019,
+          "reference_price": 3036,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3019,
+          "reference_price": 3036,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3019,
+          "reference_price": 3036,
           "retained": false
         }
       }
@@ -332,45 +332,45 @@
       "tv_symbol": "TSE:2802",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 4280,
       "high": 4310,
-      "low": 4263,
-      "close": 4268,
-      "price": 4268,
-      "daily_return_pct": 0.9460737937559129,
-      "weekly_return_pct": 2.74434280211844,
-      "monthly_return_pct": 0.2113172106128199,
-      "ytd_return_pct": 27.402985074626866,
+      "low": 4244,
+      "close": 4249,
+      "price": 4249,
+      "daily_return_pct": 0.49668874172185434,
+      "weekly_return_pct": 2.2869523350986998,
+      "monthly_return_pct": -0.23479690068091102,
+      "ytd_return_pct": 26.83582089552239,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4268,
+          "reference_price": 4249,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4268,
+          "reference_price": 4249,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4268,
+          "reference_price": 4249,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4268,
+          "reference_price": 4249,
           "retained": false
         }
       }
@@ -385,45 +385,45 @@
       "tv_symbol": "TSE:285A",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 9500,
       "high": 9798,
       "low": 9310,
-      "close": 9387,
-      "price": 9387,
-      "daily_return_pct": -3.1269349845201235,
-      "weekly_return_pct": 7.28,
-      "monthly_return_pct": -1.1478517270429656,
-      "ytd_return_pct": 148.11453992607932,
+      "close": 9498,
+      "price": 9498,
+      "daily_return_pct": -1.9814241486068114,
+      "weekly_return_pct": 8.54857142857143,
+      "monthly_return_pct": 0.02106149957877001,
+      "ytd_return_pct": 151.04846066026434,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 9387,
+          "reference_price": 9498,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 9387,
+          "reference_price": 9498,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 9387,
+          "reference_price": 9498,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 9387,
+          "reference_price": 9498,
           "retained": false
         }
       }
@@ -438,45 +438,45 @@
       "tv_symbol": "TSE:2897",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 2779,
-      "high": 2793.5,
+      "high": 2810.5,
       "low": 2766,
-      "close": 2790,
-      "price": 2790,
-      "daily_return_pct": 0.14357501794687724,
-      "weekly_return_pct": -2.566788894709272,
-      "monthly_return_pct": 0.23351895096102032,
-      "ytd_return_pct": -4.18956043956044,
+      "close": 2809.5,
+      "price": 2809.5,
+      "daily_return_pct": 0.8435032304379038,
+      "weekly_return_pct": -1.885804085908853,
+      "monthly_return_pct": 0.9340758038440813,
+      "ytd_return_pct": -3.5199175824175826,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2790,
+          "reference_price": 2809.5,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2790,
+          "reference_price": 2809.5,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2790,
+          "reference_price": 2809.5,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2790,
+          "reference_price": 2809.5,
           "retained": false
         }
       }
@@ -491,45 +491,45 @@
       "tv_symbol": "TSE:2914",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 5950,
-      "high": 5978,
+      "high": 5998,
       "low": 5875,
-      "close": 5958,
-      "price": 5958,
-      "daily_return_pct": -0.03355704697986577,
-      "weekly_return_pct": -2.087099424815119,
-      "monthly_return_pct": -1.1448481831757094,
-      "ytd_return_pct": 5.657031388544068,
+      "close": 5997,
+      "price": 5997,
+      "daily_return_pct": 0.6208053691275168,
+      "weekly_return_pct": -1.4461791290057517,
+      "monthly_return_pct": -0.49776007964161273,
+      "ytd_return_pct": 6.348643376485192,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5958,
+          "reference_price": 5997,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5958,
+          "reference_price": 5997,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5958,
+          "reference_price": 5997,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5958,
+          "reference_price": 5997,
           "retained": false
         }
       }
@@ -544,7 +544,7 @@
       "tv_symbol": "TSE:3038",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 2795,
@@ -597,45 +597,45 @@
       "tv_symbol": "TSE:3231",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 887.6,
       "high": 889.4,
       "low": 880.8,
-      "close": 882.1,
-      "price": 882.1,
-      "daily_return_pct": -0.09061048816399983,
-      "weekly_return_pct": -0.8876404494381996,
-      "monthly_return_pct": -1.8252643294379496,
-      "ytd_return_pct": -9.06185567010309,
+      "close": 887.1,
+      "price": 887.1,
+      "daily_return_pct": 0.47570506286103137,
+      "weekly_return_pct": -0.32584269662921095,
+      "monthly_return_pct": -1.2687813021702812,
+      "ytd_return_pct": -8.546391752577318,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 882.1,
+          "reference_price": 887.1,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 882.1,
+          "reference_price": 887.1,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 882.1,
+          "reference_price": 887.1,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 882.1,
+          "reference_price": 887.1,
           "retained": false
         }
       }
@@ -650,45 +650,45 @@
       "tv_symbol": "TSE:4063",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 5650,
       "high": 5729,
-      "low": 5632,
-      "close": 5653,
-      "price": 5653,
-      "daily_return_pct": 1.1451064591161209,
-      "weekly_return_pct": 3.4211489206000736,
-      "monthly_return_pct": -5.151006711409396,
-      "ytd_return_pct": 13.605305466237942,
+      "low": 5624,
+      "close": 5633,
+      "price": 5633,
+      "daily_return_pct": 0.7872606906423332,
+      "weekly_return_pct": 3.0552506403219906,
+      "monthly_return_pct": -5.4865771812080535,
+      "ytd_return_pct": 13.203376205787782,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5653,
+          "reference_price": 5633,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5653,
+          "reference_price": 5633,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5653,
+          "reference_price": 5633,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5653,
+          "reference_price": 5633,
           "retained": false
         }
       }
@@ -703,45 +703,45 @@
       "tv_symbol": "TSE:4502",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 6750,
-      "high": 6813,
+      "high": 6823,
       "low": 6689,
-      "close": 6790,
-      "price": 6790,
-      "daily_return_pct": -0.14705882352941177,
-      "weekly_return_pct": -4.393128696141932,
-      "monthly_return_pct": -5.497564370215727,
-      "ytd_return_pct": 39.13934426229508,
+      "close": 6806,
+      "price": 6806,
+      "daily_return_pct": 0.08823529411764706,
+      "weekly_return_pct": -4.16784004505773,
+      "monthly_return_pct": -5.274878218510786,
+      "ytd_return_pct": 39.467213114754095,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 6790,
+          "reference_price": 6806,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 6790,
+          "reference_price": 6806,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 6790,
+          "reference_price": 6806,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 6790,
+          "reference_price": 6806,
           "retained": false
         }
       }
@@ -756,45 +756,45 @@
       "tv_symbol": "TSE:4519",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 7050,
-      "high": 7100,
+      "high": 7108,
       "low": 6996,
-      "close": 7072,
-      "price": 7072,
-      "daily_return_pct": 0.4260153365521159,
-      "weekly_return_pct": -1.9683947879123926,
-      "monthly_return_pct": -3.0435974773786674,
-      "ytd_return_pct": -15.305389221556887,
+      "close": 7098,
+      "price": 7098,
+      "daily_return_pct": 0.7952286282306162,
+      "weekly_return_pct": -1.6079844746326586,
+      "monthly_return_pct": -2.6871401151631478,
+      "ytd_return_pct": -14.994011976047904,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 7072,
+          "reference_price": 7098,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 7072,
+          "reference_price": 7098,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 7072,
+          "reference_price": 7098,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 7072,
+          "reference_price": 7098,
           "retained": false
         }
       }
@@ -809,45 +809,45 @@
       "tv_symbol": "TSE:4568",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 2908.5,
-      "high": 2952.5,
+      "high": 2957.5,
       "low": 2901.5,
-      "close": 2938.5,
-      "price": 2938.5,
-      "daily_return_pct": 2.529658060013957,
-      "weekly_return_pct": 0.6335616438356164,
-      "monthly_return_pct": 2.9066713360182104,
-      "ytd_return_pct": -13.573529411764707,
+      "close": 2948,
+      "price": 2948,
+      "daily_return_pct": 2.8611304954640615,
+      "weekly_return_pct": 0.9589041095890412,
+      "monthly_return_pct": 3.2393626335142707,
+      "ytd_return_pct": -13.294117647058824,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2938.5,
+          "reference_price": 2948,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2938.5,
+          "reference_price": 2948,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2938.5,
+          "reference_price": 2948,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2938.5,
+          "reference_price": 2948,
           "retained": false
         }
       }
@@ -862,45 +862,45 @@
       "tv_symbol": "TSE:4689",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 519.4,
       "high": 525.5,
       "low": 516.4,
-      "close": 519.6,
-      "price": 519.6,
-      "daily_return_pct": 1.1879259980525847,
-      "weekly_return_pct": 1.345816266822699,
-      "monthly_return_pct": 1.089494163424129,
-      "ytd_return_pct": 23.508438317090572,
+      "close": 522.6,
+      "price": 522.6,
+      "daily_return_pct": 1.7721518987341818,
+      "weekly_return_pct": 1.9309537741369176,
+      "monthly_return_pct": 1.6731517509727671,
+      "ytd_return_pct": 24.22153553601142,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 519.6,
+          "reference_price": 522.6,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 519.6,
+          "reference_price": 522.6,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 519.6,
+          "reference_price": 522.6,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 519.6,
+          "reference_price": 522.6,
           "retained": false
         }
       }
@@ -915,45 +915,45 @@
       "tv_symbol": "TSE:4755",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 577,
       "high": 583.8,
-      "low": 575.7,
-      "close": 576.9,
-      "price": 576.9,
-      "daily_return_pct": 0.8390141583639145,
-      "weekly_return_pct": 4.265317187782401,
-      "monthly_return_pct": 6.972000741702211,
-      "ytd_return_pct": -42.5398406374502,
+      "low": 572.2,
+      "close": 572.7,
+      "price": 572.7,
+      "daily_return_pct": 0.10487676979549426,
+      "weekly_return_pct": 3.506235315380461,
+      "monthly_return_pct": 6.193213424809956,
+      "ytd_return_pct": -42.958167330677284,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 576.9,
+          "reference_price": 572.7,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 576.9,
+          "reference_price": 572.7,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 576.9,
+          "reference_price": 572.7,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 576.9,
+          "reference_price": 572.7,
           "retained": false
         }
       }
@@ -968,45 +968,45 @@
       "tv_symbol": "TSE:4901",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 3970,
       "high": 3981,
       "low": 3945,
-      "close": 3961,
-      "price": 3961,
-      "daily_return_pct": 0.27848101265822783,
-      "weekly_return_pct": 3.3394208192016697,
-      "monthly_return_pct": 3.9359748097612175,
-      "ytd_return_pct": 17.016248153618907,
+      "close": 3954,
+      "price": 3954,
+      "daily_return_pct": 0.10126582278481014,
+      "weekly_return_pct": 3.156796243151579,
+      "monthly_return_pct": 3.752295985305694,
+      "ytd_return_pct": 16.809453471196456,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3961,
+          "reference_price": 3954,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3961,
+          "reference_price": 3954,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3961,
+          "reference_price": 3954,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3961,
+          "reference_price": 3954,
           "retained": false
         }
       }
@@ -1021,45 +1021,45 @@
       "tv_symbol": "TSE:5016",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 1954.5,
       "high": 2044,
       "low": 1938,
-      "close": 1971,
-      "price": 1971,
-      "daily_return_pct": 1.5979381443298968,
-      "weekly_return_pct": 7.64609503003823,
-      "monthly_return_pct": -4.897466827503016,
-      "ytd_return_pct": -2.9064039408866993,
+      "close": 1976.5,
+      "price": 1976.5,
+      "daily_return_pct": 1.8814432989690721,
+      "weekly_return_pct": 7.946477334789733,
+      "monthly_return_pct": -4.632086851628468,
+      "ytd_return_pct": -2.6354679802955663,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1971,
+          "reference_price": 1976.5,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1971,
+          "reference_price": 1976.5,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1971,
+          "reference_price": 1976.5,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1971,
+          "reference_price": 1976.5,
           "retained": false
         }
       }
@@ -1074,45 +1074,45 @@
       "tv_symbol": "TSE:5019",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 1095,
       "high": 1095.5,
       "low": 1079.5,
-      "close": 1085.5,
-      "price": 1085.5,
-      "daily_return_pct": 0.4162812210915819,
-      "weekly_return_pct": -2.0306859205776173,
-      "monthly_return_pct": -12.881219903691814,
-      "ytd_return_pct": -8.781512605042018,
+      "close": 1090.5,
+      "price": 1090.5,
+      "daily_return_pct": 0.8788159111933395,
+      "weekly_return_pct": -1.57942238267148,
+      "monthly_return_pct": -12.479935794542536,
+      "ytd_return_pct": -8.361344537815127,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1085.5,
+          "reference_price": 1090.5,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1085.5,
+          "reference_price": 1090.5,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1085.5,
+          "reference_price": 1090.5,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1085.5,
+          "reference_price": 1090.5,
           "retained": false
         }
       }
@@ -1127,45 +1127,45 @@
       "tv_symbol": "TSE:5020",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 1168,
-      "high": 1171.5,
+      "high": 1188,
       "low": 1163,
-      "close": 1168,
-      "price": 1168,
-      "daily_return_pct": 1.6536118363794605,
-      "weekly_return_pct": 0.4299226139294927,
-      "monthly_return_pct": -4.4189852700491,
-      "ytd_return_pct": 4.33229120142921,
+      "close": 1171.5,
+      "price": 1171.5,
+      "daily_return_pct": 1.95822454308094,
+      "weekly_return_pct": 0.7308684436801376,
+      "monthly_return_pct": -4.132569558101473,
+      "ytd_return_pct": 4.644930772666369,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1168,
+          "reference_price": 1171.5,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1168,
+          "reference_price": 1171.5,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1168,
+          "reference_price": 1171.5,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1168,
+          "reference_price": 1171.5,
           "retained": false
         }
       }
@@ -1180,45 +1180,45 @@
       "tv_symbol": "TSE:5401",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 667.3,
       "high": 674.8,
       "low": 666.4,
-      "close": 668.9,
-      "price": 668.9,
-      "daily_return_pct": 0.23977221639442872,
-      "weekly_return_pct": -0.16417910447761533,
-      "monthly_return_pct": -4.374553252323091,
-      "ytd_return_pct": 2.278287461773697,
+      "close": 672,
+      "price": 672,
+      "daily_return_pct": 0.7043308856586311,
+      "weekly_return_pct": 0.2985074626865672,
+      "monthly_return_pct": -3.931379556826305,
+      "ytd_return_pct": 2.7522935779816513,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 668.9,
+          "reference_price": 672,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 668.9,
+          "reference_price": 672,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 668.9,
+          "reference_price": 672,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 668.9,
+          "reference_price": 672,
           "retained": false
         }
       }
@@ -1233,45 +1233,45 @@
       "tv_symbol": "TSE:5713",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 6326,
       "high": 6402,
-      "low": 6201,
-      "close": 6203,
-      "price": 6203,
-      "daily_return_pct": 0.210016155088853,
-      "weekly_return_pct": 2.7156814042059945,
-      "monthly_return_pct": -5.181901559156222,
-      "ytd_return_pct": -6.2990936555891235,
+      "low": 6191,
+      "close": 6241,
+      "price": 6241,
+      "daily_return_pct": 0.8239095315024233,
+      "weekly_return_pct": 3.344924656400066,
+      "monthly_return_pct": -4.601039437480893,
+      "ytd_return_pct": -5.7250755287009065,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 6203,
+          "reference_price": 6241,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 6203,
+          "reference_price": 6241,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 6203,
+          "reference_price": 6241,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 6203,
+          "reference_price": 6241,
           "retained": false
         }
       }
@@ -1286,7 +1286,7 @@
       "tv_symbol": "TSE:5801",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 2127,
@@ -1339,45 +1339,45 @@
       "tv_symbol": "TSE:5802",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 1523.5,
       "high": 1557,
       "low": 1508.5,
-      "close": 1521,
-      "price": 1521,
-      "daily_return_pct": -0.3603013429413692,
-      "weekly_return_pct": 6.886858749121575,
-      "monthly_return_pct": 5.041436464088398,
-      "ytd_return_pct": -6.758620689655173,
+      "close": 1522,
+      "price": 1522,
+      "daily_return_pct": -0.2947920078611202,
+      "weekly_return_pct": 6.957132817990162,
+      "monthly_return_pct": 5.110497237569061,
+      "ytd_return_pct": -6.697318007662835,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1521,
+          "reference_price": 1522,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1521,
+          "reference_price": 1522,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1521,
+          "reference_price": 1522,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1521,
+          "reference_price": 1522,
           "retained": false
         }
       }
@@ -1392,45 +1392,45 @@
       "tv_symbol": "TSE:5803",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 2400,
       "high": 2515,
       "low": 2370,
-      "close": 2437,
-      "price": 2437,
-      "daily_return_pct": 1.3938007073018515,
-      "weekly_return_pct": 6.558810668998688,
-      "monthly_return_pct": 1.4571190674437968,
-      "ytd_return_pct": -19.21547122895024,
+      "close": 2427.5,
+      "price": 2427.5,
+      "daily_return_pct": 0.998543790305804,
+      "weekly_return_pct": 6.143419326628771,
+      "monthly_return_pct": 1.061615320566195,
+      "ytd_return_pct": -19.53038834972372,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2437,
+          "reference_price": 2427.5,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2437,
+          "reference_price": 2427.5,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2437,
+          "reference_price": 2427.5,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2437,
+          "reference_price": 2427.5,
           "retained": false
         }
       }
@@ -1445,45 +1445,45 @@
       "tv_symbol": "TSE:6146",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 47450,
       "high": 48500,
       "low": 46820,
-      "close": 47360,
-      "price": 47360,
-      "daily_return_pct": 1.174962614825892,
-      "weekly_return_pct": 9.351189101824058,
-      "monthly_return_pct": 5.080985134235633,
-      "ytd_return_pct": -5.223133880328197,
+      "close": 47180,
+      "price": 47180,
+      "daily_return_pct": 0.7904293954283274,
+      "weekly_return_pct": 8.935580697298546,
+      "monthly_return_pct": 4.6816063900599065,
+      "ytd_return_pct": -5.583350010006003,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 47360,
+          "reference_price": 47180,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 47360,
+          "reference_price": 47180,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 47360,
+          "reference_price": 47180,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 47360,
+          "reference_price": 47180,
           "retained": false
         }
       }
@@ -1498,45 +1498,45 @@
       "tv_symbol": "TSE:642A",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 2064,
       "high": 2082.5,
       "low": 2030.5,
-      "close": 2032.5,
-      "price": 2032.5,
-      "daily_return_pct": -1.1670313639679066,
-      "weekly_return_pct": 2.6515151515151514,
-      "monthly_return_pct": 1.194921583271098,
-      "ytd_return_pct": -3.2142857142857144,
+      "close": 2049.5,
+      "price": 2049.5,
+      "daily_return_pct": -0.34038414782397275,
+      "weekly_return_pct": 3.51010101010101,
+      "monthly_return_pct": 2.041324371421459,
+      "ytd_return_pct": -2.4047619047619047,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2032.5,
+          "reference_price": 2049.5,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2032.5,
+          "reference_price": 2049.5,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2032.5,
+          "reference_price": 2049.5,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2032.5,
+          "reference_price": 2049.5,
           "retained": false
         }
       }
@@ -1551,45 +1551,45 @@
       "tv_symbol": "TSE:6501",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 5699,
       "high": 5818,
       "low": 5690,
-      "close": 5748,
-      "price": 5748,
-      "daily_return_pct": 2.661189498124665,
-      "weekly_return_pct": 8.330192235205427,
-      "monthly_return_pct": 4.319419237749546,
-      "ytd_return_pct": 13.844325609031491,
+      "close": 5723,
+      "price": 5723,
+      "daily_return_pct": 2.214681193070191,
+      "weekly_return_pct": 7.8590275160196015,
+      "monthly_return_pct": 3.865698729582577,
+      "ytd_return_pct": 13.349178055060408,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5748,
+          "reference_price": 5723,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5748,
+          "reference_price": 5723,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5748,
+          "reference_price": 5723,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5748,
+          "reference_price": 5723,
           "retained": false
         }
       }
@@ -1604,45 +1604,45 @@
       "tv_symbol": "TSE:6506",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 4108,
       "high": 4286,
-      "low": 4100,
-      "close": 4127,
-      "price": 4127,
-      "daily_return_pct": 0.9293225727561751,
-      "weekly_return_pct": 12.207721587819467,
-      "monthly_return_pct": 15.79685746352413,
-      "ytd_return_pct": -15.706699346405228,
+      "low": 4086,
+      "close": 4093,
+      "price": 4093,
+      "daily_return_pct": 0.09782342871117633,
+      "weekly_return_pct": 11.283306144643829,
+      "monthly_return_pct": 14.842873176206508,
+      "ytd_return_pct": -16.401143790849673,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4127,
+          "reference_price": 4093,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4127,
+          "reference_price": 4093,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4127,
+          "reference_price": 4093,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4127,
+          "reference_price": 4093,
           "retained": false
         }
       }
@@ -1657,45 +1657,45 @@
       "tv_symbol": "TSE:6702",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 3900,
       "high": 3953,
       "low": 3857,
-      "close": 3858,
-      "price": 3858,
-      "daily_return_pct": -0.7971200822833634,
-      "weekly_return_pct": -2.4525916561314793,
-      "monthly_return_pct": 7.76536312849162,
-      "ytd_return_pct": -11.554332874828061,
+      "close": 3871,
+      "price": 3871,
+      "daily_return_pct": -0.4628439187451787,
+      "weekly_return_pct": -2.1238938053097343,
+      "monthly_return_pct": 8.128491620111731,
+      "ytd_return_pct": -11.256304447501146,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3858,
+          "reference_price": 3871,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3858,
+          "reference_price": 3871,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3858,
+          "reference_price": 3871,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3858,
+          "reference_price": 3871,
           "retained": false
         }
       }
@@ -1710,45 +1710,45 @@
       "tv_symbol": "TSE:6723",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 2941.5,
       "high": 3055,
-      "low": 2940,
-      "close": 2971,
-      "price": 2971,
-      "daily_return_pct": 2.749438007954349,
-      "weekly_return_pct": 12.580522925350513,
-      "monthly_return_pct": 10.672378468988638,
-      "ytd_return_pct": 33.889139251915275,
+      "low": 2732,
+      "close": 2740.5,
+      "price": 2740.5,
+      "daily_return_pct": -5.222203008818952,
+      "weekly_return_pct": 3.8461538461538463,
+      "monthly_return_pct": 2.0860495436766624,
+      "ytd_return_pct": 23.501577287066247,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2971,
+          "reference_price": 2740.5,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2971,
+          "reference_price": 2740.5,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2971,
+          "reference_price": 2740.5,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2971,
+          "reference_price": 2740.5,
           "retained": false
         }
       }
@@ -1763,45 +1763,45 @@
       "tv_symbol": "TSE:6758",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 4048,
       "high": 4143,
       "low": 4034,
-      "close": 4127,
-      "price": 4127,
-      "daily_return_pct": 1.7504930966469427,
-      "weekly_return_pct": 0.8799804448790027,
-      "monthly_return_pct": -7.507844016136262,
-      "ytd_return_pct": 2.0776651001731388,
+      "close": 4133,
+      "price": 4133,
+      "daily_return_pct": 1.898422090729783,
+      "weekly_return_pct": 1.0266438523588364,
+      "monthly_return_pct": -7.37337516808606,
+      "ytd_return_pct": 2.226069750185506,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4127,
+          "reference_price": 4133,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4127,
+          "reference_price": 4133,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4127,
+          "reference_price": 4133,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4127,
+          "reference_price": 4133,
           "retained": false
         }
       }
@@ -1816,45 +1816,45 @@
       "tv_symbol": "TSE:6857",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 28905,
       "high": 29890,
       "low": 28510,
-      "close": 28985,
-      "price": 28985,
-      "daily_return_pct": 3.870274144418563,
-      "weekly_return_pct": 13.666666666666666,
-      "monthly_return_pct": 2.856635911994322,
-      "ytd_return_pct": 42.04851752021563,
+      "close": 29265,
+      "price": 29265,
+      "daily_return_pct": 4.873678552230783,
+      "weekly_return_pct": 14.76470588235294,
+      "monthly_return_pct": 3.8502484031227824,
+      "ytd_return_pct": 43.42073021318304,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 28985,
+          "reference_price": 29265,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 28985,
+          "reference_price": 29265,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 28985,
+          "reference_price": 29265,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 28985,
+          "reference_price": 29265,
           "retained": false
         }
       }
@@ -1869,45 +1869,45 @@
       "tv_symbol": "TSE:6861",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 15170,
       "high": 15560,
-      "low": 15155,
-      "close": 15250,
-      "price": 15250,
-      "daily_return_pct": 0.9265387160820648,
-      "weekly_return_pct": 3.741496598639456,
-      "monthly_return_pct": 0.7931262392597489,
-      "ytd_return_pct": 32.14904679376083,
+      "low": 15150,
+      "close": 15165,
+      "price": 15165,
+      "daily_return_pct": 0.3639973527465255,
+      "weekly_return_pct": 3.1632653061224487,
+      "monthly_return_pct": 0.19828155981493722,
+      "ytd_return_pct": 31.412478336221838,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 15250,
+          "reference_price": 15165,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 15250,
+          "reference_price": 15165,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 15250,
+          "reference_price": 15165,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 15250,
+          "reference_price": 15165,
           "retained": false
         }
       }
@@ -1922,45 +1922,45 @@
       "tv_symbol": "TSE:6954",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 5800,
       "high": 5994,
       "low": 5790,
-      "close": 5857,
-      "price": 5857,
-      "daily_return_pct": 2.538515406162465,
-      "weekly_return_pct": 7.943236269812017,
-      "monthly_return_pct": 6.860062032475825,
-      "ytd_return_pct": -6.467582242095177,
+      "close": 5825,
+      "price": 5825,
+      "daily_return_pct": 1.9782913165266105,
+      "weekly_return_pct": 7.353483228897899,
+      "monthly_return_pct": 6.276226965882138,
+      "ytd_return_pct": -6.978601085915043,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5857,
+          "reference_price": 5825,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5857,
+          "reference_price": 5825,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5857,
+          "reference_price": 5825,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5857,
+          "reference_price": 5825,
           "retained": false
         }
       }
@@ -1975,45 +1975,45 @@
       "tv_symbol": "TSE:6981",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 5640,
       "high": 5771,
-      "low": 5581,
-      "close": 5621,
-      "price": 5621,
-      "daily_return_pct": 0.4108610217934977,
-      "weekly_return_pct": 10.150891632373114,
-      "monthly_return_pct": 4.479553903345725,
-      "ytd_return_pct": 68.14238707747532,
+      "low": 5554,
+      "close": 5586,
+      "price": 5586,
+      "daily_return_pct": -0.21436227224008575,
+      "weekly_return_pct": 9.465020576131687,
+      "monthly_return_pct": 3.8289962825278807,
+      "ytd_return_pct": 67.09542327250972,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5621,
+          "reference_price": 5586,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5621,
+          "reference_price": 5586,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5621,
+          "reference_price": 5586,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 5621,
+          "reference_price": 5586,
           "retained": false
         }
       }
@@ -2028,45 +2028,45 @@
       "tv_symbol": "TSE:7011",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 3148,
       "high": 3234,
       "low": 3147,
-      "close": 3188,
-      "price": 3188,
-      "daily_return_pct": 3.204920686306248,
-      "weekly_return_pct": 5.667882001988731,
-      "monthly_return_pct": 12.849557522123895,
-      "ytd_return_pct": -20.319920019995003,
+      "close": 3184,
+      "price": 3184,
+      "daily_return_pct": 3.0754289414049856,
+      "weekly_return_pct": 5.535299966854492,
+      "monthly_return_pct": 12.70796460176991,
+      "ytd_return_pct": -20.419895026243438,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3188,
+          "reference_price": 3184,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3188,
+          "reference_price": 3184,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3188,
+          "reference_price": 3184,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3188,
+          "reference_price": 3184,
           "retained": false
         }
       }
@@ -2081,45 +2081,45 @@
       "tv_symbol": "TSE:7012",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 1790,
       "high": 1838.5,
-      "low": 1790,
-      "close": 1803,
-      "price": 1803,
-      "daily_return_pct": 1.9508057675996608,
-      "weekly_return_pct": -0.0831255195344971,
-      "monthly_return_pct": 9.604863221884498,
-      "ytd_return_pct": -15.983224603914259,
+      "low": 1787,
+      "close": 1793,
+      "price": 1793,
+      "daily_return_pct": 1.3853548204693245,
+      "weekly_return_pct": -0.6372956497644777,
+      "monthly_return_pct": 8.99696048632219,
+      "ytd_return_pct": -16.449207828518173,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1803,
+          "reference_price": 1793,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1803,
+          "reference_price": 1793,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1803,
+          "reference_price": 1793,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1803,
+          "reference_price": 1793,
           "retained": false
         }
       }
@@ -2134,45 +2134,45 @@
       "tv_symbol": "TSE:7203",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 3268,
-      "high": 3300,
+      "high": 3313,
       "low": 3257,
-      "close": 3287,
-      "price": 3287,
-      "daily_return_pct": 0.4277421326000611,
-      "weekly_return_pct": -2.3179791976225856,
-      "monthly_return_pct": -3.5787621003226753,
-      "ytd_return_pct": -3.6352975666959835,
+      "close": 3307,
+      "price": 3307,
+      "daily_return_pct": 1.0388023220287197,
+      "weekly_return_pct": -1.723625557206538,
+      "monthly_return_pct": -2.992079788794368,
+      "ytd_return_pct": -3.048959249486954,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3287,
+          "reference_price": 3307,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3287,
+          "reference_price": 3307,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3287,
+          "reference_price": 3307,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 3287,
+          "reference_price": 3307,
           "retained": false
         }
       }
@@ -2187,45 +2187,45 @@
       "tv_symbol": "TSE:7272",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 1704,
       "high": 1731.5,
       "low": 1699.5,
-      "close": 1719,
-      "price": 1719,
-      "daily_return_pct": -0.2900232018561485,
-      "weekly_return_pct": -0.2321532211259431,
-      "monthly_return_pct": -4.817275747508306,
-      "ytd_return_pct": 46.860316104228964,
+      "close": 1725.5,
+      "price": 1725.5,
+      "daily_return_pct": 0.08700696055684454,
+      "weekly_return_pct": 0.14509576320371445,
+      "monthly_return_pct": -4.457364341085271,
+      "ytd_return_pct": 47.41563434429731,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1719,
+          "reference_price": 1725.5,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1719,
+          "reference_price": 1725.5,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1719,
+          "reference_price": 1725.5,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1719,
+          "reference_price": 1725.5,
           "retained": false
         }
       }
@@ -2240,45 +2240,45 @@
       "tv_symbol": "TSE:7453",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 4666,
       "high": 4698,
       "low": 4580,
-      "close": 4589,
-      "price": 4589,
-      "daily_return_pct": -1.4178302900107411,
-      "weekly_return_pct": -5.342409240924092,
-      "monthly_return_pct": -8.201640328065613,
-      "ytd_return_pct": 63.62988054911749,
+      "close": 4617,
+      "price": 4617,
+      "daily_return_pct": -0.8163265306122449,
+      "weekly_return_pct": -4.764851485148515,
+      "monthly_return_pct": -7.641528305661133,
+      "ytd_return_pct": 64.62827598502408,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4589,
+          "reference_price": 4617,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4589,
+          "reference_price": 4617,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4589,
+          "reference_price": 4617,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4589,
+          "reference_price": 4617,
           "retained": false
         }
       }
@@ -2293,45 +2293,45 @@
       "tv_symbol": "TSE:7532",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 734.9,
       "high": 742.9,
       "low": 728.7,
-      "close": 730.8,
-      "price": 730.8,
-      "daily_return_pct": -1.0828370330265296,
-      "weekly_return_pct": -3.2949583167923895,
-      "monthly_return_pct": -9.788914948771765,
-      "ytd_return_pct": -21.587982832618028,
+      "close": 730,
+      "price": 730,
+      "daily_return_pct": -1.1911207363291763,
+      "weekly_return_pct": -3.4008204313881225,
+      "monthly_return_pct": -9.887668189112457,
+      "ytd_return_pct": -21.673819742489272,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 730.8,
+          "reference_price": 730,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 730.8,
+          "reference_price": 730,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 730.8,
+          "reference_price": 730,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 730.8,
+          "reference_price": 730,
           "retained": false
         }
       }
@@ -2346,45 +2346,45 @@
       "tv_symbol": "TSE:7581",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 8140,
       "high": 8270,
-      "low": 8030,
-      "close": 8050,
-      "price": 8050,
-      "daily_return_pct": -2.7777777777777777,
-      "weekly_return_pct": -0.4944375772558714,
-      "monthly_return_pct": -5.737704918032787,
-      "ytd_return_pct": 46.63023679417122,
+      "low": 8000,
+      "close": 8130,
+      "price": 8130,
+      "daily_return_pct": -1.8115942028985508,
+      "weekly_return_pct": 0.4944375772558714,
+      "monthly_return_pct": -4.8009367681498825,
+      "ytd_return_pct": 48.08743169398907,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8050,
+          "reference_price": 8130,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8050,
+          "reference_price": 8130,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8050,
+          "reference_price": 8130,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8050,
+          "reference_price": 8130,
           "retained": false
         }
       }
@@ -2399,45 +2399,45 @@
       "tv_symbol": "TSE:7735",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 8030,
       "high": 8308,
-      "low": 7977,
-      "close": 8067,
-      "price": 8067,
-      "daily_return_pct": 1.1536050156739812,
-      "weekly_return_pct": 14.05344266930581,
-      "monthly_return_pct": 1.5355569540591567,
-      "ytd_return_pct": -0.3766594627971596,
+      "low": 7961,
+      "close": 7969,
+      "price": 7969,
+      "daily_return_pct": -0.07523510971786833,
+      "weekly_return_pct": 12.667891983599604,
+      "monthly_return_pct": 0.3020767778477029,
+      "ytd_return_pct": -1.5869095399814757,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8067,
+          "reference_price": 7969,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8067,
+          "reference_price": 7969,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8067,
+          "reference_price": 7969,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8067,
+          "reference_price": 7969,
           "retained": false
         }
       }
@@ -2452,45 +2452,45 @@
       "tv_symbol": "TSE:7741",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 24940,
       "high": 25115,
       "low": 24800,
-      "close": 24915,
-      "price": 24915,
-      "daily_return_pct": 0.5853855470327008,
-      "weekly_return_pct": 1.1776649746192893,
-      "monthly_return_pct": 2.068824252355592,
-      "ytd_return_pct": 4.050950093965337,
+      "close": 24985,
+      "price": 24985,
+      "daily_return_pct": 0.8679854662898667,
+      "weekly_return_pct": 1.4619289340101522,
+      "monthly_return_pct": 2.355591970503892,
+      "ytd_return_pct": 4.343286698684485,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 24915,
+          "reference_price": 24985,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 24915,
+          "reference_price": 24985,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 24915,
+          "reference_price": 24985,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 24915,
+          "reference_price": 24985,
           "retained": false
         }
       }
@@ -2505,45 +2505,45 @@
       "tv_symbol": "TSE:7974",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 8600,
       "high": 8862,
       "low": 8585,
-      "close": 8754,
-      "price": 8754,
-      "daily_return_pct": 2.278303540133193,
-      "weekly_return_pct": -0.10270455323519344,
-      "monthly_return_pct": -2.5817939016247493,
-      "ytd_return_pct": -19.540441176470587,
+      "close": 8819,
+      "price": 8819,
+      "daily_return_pct": 3.037738053510924,
+      "weekly_return_pct": 0.6390505534634258,
+      "monthly_return_pct": -1.8584464722902292,
+      "ytd_return_pct": -18.94301470588235,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8754,
+          "reference_price": 8819,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8754,
+          "reference_price": 8819,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8754,
+          "reference_price": 8819,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8754,
+          "reference_price": 8819,
           "retained": false
         }
       }
@@ -2558,45 +2558,45 @@
       "tv_symbol": "TSE:8001",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 2242.5,
       "high": 2268.5,
       "low": 2233.5,
-      "close": 2254.5,
-      "price": 2254.5,
-      "daily_return_pct": 1.8292682926829267,
-      "weekly_return_pct": 0.4455335263978615,
-      "monthly_return_pct": -2.8860650441524878,
-      "ytd_return_pct": 12.164179104477611,
+      "close": 2257,
+      "price": 2257,
+      "daily_return_pct": 1.942186088527552,
+      "weekly_return_pct": 0.5569169079973268,
+      "monthly_return_pct": -2.7783760499676933,
+      "ytd_return_pct": 12.288557213930348,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2254.5,
+          "reference_price": 2257,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2254.5,
+          "reference_price": 2257,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2254.5,
+          "reference_price": 2257,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2254.5,
+          "reference_price": 2257,
           "retained": false
         }
       }
@@ -2611,45 +2611,45 @@
       "tv_symbol": "TSE:8002",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 4586,
       "high": 4606,
-      "low": 4568,
-      "close": 4571,
-      "price": 4571,
-      "daily_return_pct": 1.7133956386292832,
-      "weekly_return_pct": -0.43563493792202135,
-      "monthly_return_pct": -4.091481326059589,
-      "ytd_return_pct": 3.346145150350441,
+      "low": 4566,
+      "close": 4584,
+      "price": 4584,
+      "daily_return_pct": 2.0026702269692924,
+      "weekly_return_pct": -0.15247222827270746,
+      "monthly_return_pct": -3.8187159043222825,
+      "ytd_return_pct": 3.6400633054487903,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4571,
+          "reference_price": 4584,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4571,
+          "reference_price": 4584,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4571,
+          "reference_price": 4584,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4571,
+          "reference_price": 4584,
           "retained": false
         }
       }
@@ -2664,45 +2664,45 @@
       "tv_symbol": "TSE:8031",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 4538,
-      "high": 4576,
+      "high": 4636,
       "low": 4525,
-      "close": 4545,
-      "price": 4545,
-      "daily_return_pct": 1.3830024537140309,
-      "weekly_return_pct": -0.06596306068601583,
-      "monthly_return_pct": -4.43650126156434,
-      "ytd_return_pct": -3.5646085295989813,
+      "close": 4606,
+      "price": 4606,
+      "daily_return_pct": 2.7436984162391256,
+      "weekly_return_pct": 1.2752858399296394,
+      "monthly_return_pct": -3.153910849453322,
+      "ytd_return_pct": -2.270316146827923,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4545,
+          "reference_price": 4606,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4545,
+          "reference_price": 4606,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4545,
+          "reference_price": 4606,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4545,
+          "reference_price": 4606,
           "retained": false
         }
       }
@@ -2717,45 +2717,45 @@
       "tv_symbol": "TSE:8035",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 8638,
       "high": 8864,
       "low": 8575,
-      "close": 8665,
-      "price": 8665,
-      "daily_return_pct": 0.8378913068776911,
-      "weekly_return_pct": 12.649505980239208,
-      "monthly_return_pct": -0.6649088616301732,
-      "ytd_return_pct": 20.08037694013304,
+      "close": 8635,
+      "price": 8635,
+      "daily_return_pct": 0.4887699290119865,
+      "weekly_return_pct": 12.259490379615185,
+      "monthly_return_pct": -1.008827238335435,
+      "ytd_return_pct": 19.664634146341463,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8665,
+          "reference_price": 8635,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8665,
+          "reference_price": 8635,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8665,
+          "reference_price": 8635,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 8665,
+          "reference_price": 8635,
           "retained": false
         }
       }
@@ -2770,45 +2770,45 @@
       "tv_symbol": "TSE:8053",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 1629.5,
       "high": 1645,
       "low": 1612,
-      "close": 1615.5,
-      "price": 1615.5,
-      "daily_return_pct": 0.7169576059850374,
-      "weekly_return_pct": 2.571428571428571,
-      "monthly_return_pct": -1.7036811682385153,
-      "ytd_return_pct": 16.579469601298936,
+      "close": 1617.5,
+      "price": 1617.5,
+      "daily_return_pct": 0.841645885286783,
+      "weekly_return_pct": 2.6984126984126986,
+      "monthly_return_pct": -1.5819896562214786,
+      "ytd_return_pct": 16.72379577845932,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1615.5,
+          "reference_price": 1617.5,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1615.5,
+          "reference_price": 1617.5,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1615.5,
+          "reference_price": 1617.5,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1615.5,
+          "reference_price": 1617.5,
           "retained": false
         }
       }
@@ -2823,45 +2823,45 @@
       "tv_symbol": "TSE:8058",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 4980,
       "high": 5043,
-      "low": 4964,
-      "close": 4983,
-      "price": 4983,
-      "daily_return_pct": 1.4867617107942974,
-      "weekly_return_pct": -3.223926976111866,
-      "monthly_return_pct": -5.839002267573696,
-      "ytd_return_pct": 37.651933701657455,
+      "low": 4961,
+      "close": 4976,
+      "price": 4976,
+      "daily_return_pct": 1.3441955193482689,
+      "weekly_return_pct": -3.359875704020198,
+      "monthly_return_pct": -5.971277399848828,
+      "ytd_return_pct": 37.4585635359116,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4983,
+          "reference_price": 4976,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4983,
+          "reference_price": 4976,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4983,
+          "reference_price": 4976,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4983,
+          "reference_price": 4976,
           "retained": false
         }
       }
@@ -2876,45 +2876,45 @@
       "tv_symbol": "TSE:8136",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 960,
       "high": 973.3,
       "low": 957.5,
-      "close": 964.4,
-      "price": 964.4,
-      "daily_return_pct": 0.6155451225873737,
-      "weekly_return_pct": -4.039800995024878,
-      "monthly_return_pct": -6.003898635477585,
-      "ytd_return_pct": -1.9320724018710596,
+      "close": 965.3,
+      "price": 965.3,
+      "daily_return_pct": 0.7094418362023948,
+      "weekly_return_pct": -3.9502487562189095,
+      "monthly_return_pct": -5.9161793372319735,
+      "ytd_return_pct": -1.8405531828350643,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 964.4,
+          "reference_price": 965.3,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 964.4,
+          "reference_price": 965.3,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 964.4,
+          "reference_price": 965.3,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 964.4,
+          "reference_price": 965.3,
           "retained": false
         }
       }
@@ -2929,45 +2929,45 @@
       "tv_symbol": "TSE:8252",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 2858.5,
       "high": 2878.5,
       "low": 2840,
-      "close": 2847,
-      "price": 2847,
-      "daily_return_pct": 0.21119324181626187,
-      "weekly_return_pct": 0.14069644741470277,
-      "monthly_return_pct": -0.5241090146750524,
-      "ytd_return_pct": -11.720930232558139,
+      "close": 2849.5,
+      "price": 2849.5,
+      "daily_return_pct": 0.29919042590637096,
+      "weekly_return_pct": 0.22863172704889204,
+      "monthly_return_pct": -0.4367575122292104,
+      "ytd_return_pct": -11.643410852713178,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2847,
+          "reference_price": 2849.5,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2847,
+          "reference_price": 2849.5,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2847,
+          "reference_price": 2849.5,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2847,
+          "reference_price": 2849.5,
           "retained": false
         }
       }
@@ -2982,45 +2982,45 @@
       "tv_symbol": "TSE:8267",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 1123,
       "high": 1125,
-      "low": 1104.5,
-      "close": 1109,
-      "price": 1109,
-      "daily_return_pct": -1.2466607301869992,
-      "weekly_return_pct": -3.14410480349345,
-      "monthly_return_pct": -6.413502109704641,
-      "ytd_return_pct": -55.30028214429665,
+      "low": 1101,
+      "close": 1107,
+      "price": 1107,
+      "daily_return_pct": -1.4247551202137132,
+      "weekly_return_pct": -3.318777292576419,
+      "monthly_return_pct": -6.582278481012659,
+      "ytd_return_pct": -55.380894800483674,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1109,
+          "reference_price": 1107,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1109,
+          "reference_price": 1107,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1109,
+          "reference_price": 1107,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1109,
+          "reference_price": 1107,
           "retained": false
         }
       }
@@ -3035,45 +3035,45 @@
       "tv_symbol": "TSE:8306",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 3055,
       "high": 3069,
       "low": 2984.5,
-      "close": 2992.5,
-      "price": 2992.5,
-      "daily_return_pct": 0,
-      "weekly_return_pct": -2.1739130434782608,
-      "monthly_return_pct": -7.838004311672313,
-      "ytd_return_pct": 18.820726622989874,
+      "close": 2992,
+      "price": 2992,
+      "daily_return_pct": -0.01670843776106934,
+      "weekly_return_pct": -2.190258254331481,
+      "monthly_return_pct": -7.853403141361256,
+      "ytd_return_pct": 18.80087353583482,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2992.5,
+          "reference_price": 2992,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2992.5,
+          "reference_price": 2992,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2992.5,
+          "reference_price": 2992,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2992.5,
+          "reference_price": 2992,
           "retained": false
         }
       }
@@ -3088,45 +3088,45 @@
       "tv_symbol": "TSE:8316",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 2937,
       "high": 2958.5,
-      "low": 2886,
-      "close": 2890,
-      "price": 2890,
-      "daily_return_pct": 0.4169562195969423,
-      "weekly_return_pct": -1.044341722307824,
-      "monthly_return_pct": -6.593406593406594,
-      "ytd_return_pct": 12.015503875968992,
+      "low": 2885,
+      "close": 2887,
+      "price": 2887,
+      "daily_return_pct": 0.3127171646977068,
+      "weekly_return_pct": -1.1470638589282658,
+      "monthly_return_pct": -6.690368455074338,
+      "ytd_return_pct": 11.89922480620155,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2890,
+          "reference_price": 2887,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2890,
+          "reference_price": 2887,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2890,
+          "reference_price": 2887,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2890,
+          "reference_price": 2887,
           "retained": false
         }
       }
@@ -3141,45 +3141,45 @@
       "tv_symbol": "TSE:8411",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 7446,
       "high": 7506,
-      "low": 7308,
-      "close": 7338,
-      "price": 7338,
-      "daily_return_pct": 1.6625103906899419,
-      "weekly_return_pct": -0.12249897917517355,
-      "monthly_return_pct": -7.371875788942186,
-      "ytd_return_pct": 26.955017301038062,
+      "low": 7297,
+      "close": 7306,
+      "price": 7306,
+      "daily_return_pct": 1.2191742865059574,
+      "weekly_return_pct": -0.5580509051313461,
+      "monthly_return_pct": -7.775814188336279,
+      "ytd_return_pct": 26.401384083044984,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 7338,
+          "reference_price": 7306,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 7338,
+          "reference_price": 7306,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 7338,
+          "reference_price": 7306,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 7338,
+          "reference_price": 7306,
           "retained": false
         }
       }
@@ -3194,45 +3194,45 @@
       "tv_symbol": "TSE:8766",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 550,
-      "high": 558,
+      "high": 562.5,
       "low": 549.7,
-      "close": 556.3,
-      "price": 556.3,
-      "daily_return_pct": 1.385092035720778,
-      "weekly_return_pct": -4.67786154900618,
-      "monthly_return_pct": -6.614067483632716,
-      "ytd_return_pct": 41.55215577226497,
+      "close": 561.1,
+      "price": 561.1,
+      "daily_return_pct": 2.2598870056497136,
+      "weekly_return_pct": -3.855380397532556,
+      "monthly_return_pct": -5.8082927648145075,
+      "ytd_return_pct": 42.77352975699781,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 556.3,
+          "reference_price": 561.1,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 556.3,
+          "reference_price": 561.1,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 556.3,
+          "reference_price": 561.1,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 556.3,
+          "reference_price": 561.1,
           "retained": false
         }
       }
@@ -3247,45 +3247,45 @@
       "tv_symbol": "TSE:9432",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 174.1,
-      "high": 175.6,
+      "high": 176.2,
       "low": 173.3,
-      "close": 174.5,
-      "price": 174.5,
-      "daily_return_pct": 0.8087810514153702,
-      "weekly_return_pct": -0.6829823562891228,
-      "monthly_return_pct": 3.2544378698224854,
-      "ytd_return_pct": 10.512982900569977,
+      "close": 175.8,
+      "price": 175.8,
+      "daily_return_pct": 1.559792027729646,
+      "weekly_return_pct": 0.056915196357440384,
+      "monthly_return_pct": 4.023668639053262,
+      "ytd_return_pct": 11.336288790373656,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 174.5,
+          "reference_price": 175.8,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 174.5,
+          "reference_price": 175.8,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 174.5,
+          "reference_price": 175.8,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 174.5,
+          "reference_price": 175.8,
           "retained": false
         }
       }
@@ -3300,45 +3300,45 @@
       "tv_symbol": "TSE:9433",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 2837,
-      "high": 2845,
+      "high": 2853.5,
       "low": 2801,
-      "close": 2830,
-      "price": 2830,
-      "daily_return_pct": 0.05303164221318721,
-      "weekly_return_pct": -1.100821247597414,
-      "monthly_return_pct": 2.909090909090909,
-      "ytd_return_pct": 4.428044280442805,
+      "close": 2848.5,
+      "price": 2848.5,
+      "daily_return_pct": 0.707088562842496,
+      "weekly_return_pct": -0.4543071815481391,
+      "monthly_return_pct": 3.581818181818182,
+      "ytd_return_pct": 5.11070110701107,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2830,
+          "reference_price": 2848.5,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2830,
+          "reference_price": 2848.5,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2830,
+          "reference_price": 2848.5,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 2830,
+          "reference_price": 2848.5,
           "retained": false
         }
       }
@@ -3353,45 +3353,45 @@
       "tv_symbol": "TSE:9434",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 243.9,
-      "high": 245.4,
+      "high": 245.8,
       "low": 241.9,
-      "close": 244.3,
-      "price": 244.3,
-      "daily_return_pct": 0.1640016400164025,
-      "weekly_return_pct": -0.12264922322157928,
-      "monthly_return_pct": 4.939862542955327,
-      "ytd_return_pct": 13.364269141531327,
+      "close": 245.6,
+      "price": 245.6,
+      "daily_return_pct": 0.697006970069696,
+      "weekly_return_pct": 0.4088307440719542,
+      "monthly_return_pct": 5.498281786941573,
+      "ytd_return_pct": 13.96751740139211,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 244.3,
+          "reference_price": 245.6,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 244.3,
+          "reference_price": 245.6,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 244.3,
+          "reference_price": 245.6,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 244.3,
+          "reference_price": 245.6,
           "retained": false
         }
       }
@@ -3406,45 +3406,45 @@
       "tv_symbol": "TSE:9501",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 491.3,
       "high": 497.8,
-      "low": 473.5,
-      "close": 473.5,
-      "price": 473.5,
-      "daily_return_pct": -2.6521381578947323,
-      "weekly_return_pct": 15.855150477122587,
-      "monthly_return_pct": 9.02601888095786,
-      "ytd_return_pct": -29.31780862815345,
+      "low": 470.7,
+      "close": 476,
+      "price": 476,
+      "daily_return_pct": -2.1381578947368376,
+      "weekly_return_pct": 16.466846097381946,
+      "monthly_return_pct": 9.601657840202622,
+      "ytd_return_pct": -28.94461859979101,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 473.5,
+          "reference_price": 476,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 473.5,
+          "reference_price": 476,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 473.5,
+          "reference_price": 476,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 473.5,
+          "reference_price": 476,
           "retained": false
         }
       }
@@ -3459,45 +3459,45 @@
       "tv_symbol": "TSE:9509",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 1095,
       "high": 1103.5,
       "low": 1083.5,
-      "close": 1087,
-      "price": 1087,
-      "daily_return_pct": -0.2294630564479119,
-      "weekly_return_pct": 4.418828049951969,
-      "monthly_return_pct": 1.8266978922716628,
-      "ytd_return_pct": 2.0657276995305165,
+      "close": 1096,
+      "price": 1096,
+      "daily_return_pct": 0.5966039467645708,
+      "weekly_return_pct": 5.283381364073007,
+      "monthly_return_pct": 2.669789227166276,
+      "ytd_return_pct": 2.9107981220657275,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1087,
+          "reference_price": 1096,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1087,
+          "reference_price": 1096,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1087,
+          "reference_price": 1096,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 1087,
+          "reference_price": 1096,
           "retained": false
         }
       }
@@ -3512,7 +3512,7 @@
       "tv_symbol": "TSE:9531",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 6972,
@@ -3565,45 +3565,45 @@
       "tv_symbol": "TSE:9984",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-18T03:00:29.495159+00:00",
+      "observed_at_utc": "2026-12-18T05:00:29.467527+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 4312,
-      "high": 4322,
+      "high": 4332,
       "low": 4172,
-      "close": 4274,
-      "price": 4274,
-      "daily_return_pct": 2.02912389591788,
-      "weekly_return_pct": 28.812537673297168,
-      "monthly_return_pct": 38.36192942699903,
-      "ytd_return_pct": -5.442477876106195,
+      "close": 4272,
+      "price": 4272,
+      "daily_return_pct": 1.9813798042492243,
+      "weekly_return_pct": 28.75226039783002,
+      "monthly_return_pct": 38.2971835545484,
+      "ytd_return_pct": -5.486725663716814,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4274,
+          "reference_price": 4272,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4274,
+          "reference_price": 4272,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4274,
+          "reference_price": 4272,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 4274,
+          "reference_price": 4272,
           "retained": false
         }
       }
