@@ -1,7 +1,7 @@
 {
   "schema": "public-stock-market/1",
   "market": "DE",
-  "captured_at_utc": "2026-12-22T13:00:31.936924+00:00",
+  "captured_at_utc": "2026-12-22T15:00:36.048566+00:00",
   "quote_count": 1,
   "by_security_id": {
     "DE:SIE.DE": {
@@ -14,45 +14,45 @@
       "tv_symbol": "XETR:SIE",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-22T13:00:31.936924+00:00",
+      "observed_at_utc": "2026-12-22T15:00:36.048566+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 258.6,
-      "high": 260.25,
-      "low": 257.65,
-      "close": 258.7,
-      "price": 258.7,
-      "daily_return_pct": 0.29075402209730566,
-      "weekly_return_pct": 1.153470185728246,
-      "monthly_return_pct": 2.2933965994464147,
-      "ytd_return_pct": 8.265327474367023,
+      "high": 260.65,
+      "low": 257.55,
+      "close": 259.6,
+      "price": 259.6,
+      "daily_return_pct": 0.6396588486140857,
+      "weekly_return_pct": 1.5053763440860304,
+      "monthly_return_pct": 2.6492684855674247,
+      "ytd_return_pct": 8.64197530864199,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 258.7,
+          "reference_price": 259.6,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 258.7,
+          "reference_price": 259.6,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 258.7,
+          "reference_price": 259.6,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 258.7,
+          "reference_price": 259.6,
           "retained": false
         }
       }
