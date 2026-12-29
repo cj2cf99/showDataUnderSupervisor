@@ -1,7 +1,7 @@
 {
   "schema": "public-stock-market/1",
   "market": "DE",
-  "captured_at_utc": "2026-12-29T09:00:34.916451+00:00",
+  "captured_at_utc": "2026-12-29T11:00:32.902060+00:00",
   "quote_count": 1,
   "by_security_id": {
     "DE:SIE.DE": {
@@ -14,45 +14,45 @@
       "tv_symbol": "XETR:SIE",
       "status": "ohlc_present_time_unverified",
       "last_attempt_status": "ok",
-      "observed_at_utc": "2026-12-29T09:00:34.916451+00:00",
+      "observed_at_utc": "2026-12-29T11:00:32.902060+00:00",
       "quote_as_of": null,
       "source_trade_date_verified": false,
       "open": 265.2,
       "high": 266.75,
-      "low": 265,
-      "close": 265.5,
-      "price": 265.5,
-      "daily_return_pct": 0.22650056625142423,
-      "weekly_return_pct": 0.7398975526465522,
-      "monthly_return_pct": 4.982206405693948,
-      "ytd_return_pct": 11.111111111111116,
+      "low": 264.55,
+      "close": 264.9,
+      "price": 264.9,
+      "daily_return_pct": 0,
+      "weekly_return_pct": 0.512236767216834,
+      "monthly_return_pct": 4.744958481613275,
+      "ytd_return_pct": 10.860012554927806,
       "return_provenance": {
         "daily_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 265.5,
+          "reference_price": 264.9,
           "retained": false
         },
         "weekly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 265.5,
+          "reference_price": 264.9,
           "retained": false
         },
         "monthly_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 265.5,
+          "reference_price": 264.9,
           "retained": false
         },
         "ytd_return_pct": {
           "source": "tradingview_scanner",
           "quote_as_of": null,
           "trade_date": null,
-          "reference_price": 265.5,
+          "reference_price": 264.9,
           "retained": false
         }
       }
