@@ -1,7 +1,7 @@
 {
   "schema": "heatmap-updates/1",
   "metadata": {
-    "collected_at_jst": "2027-01-01T08:00:35.228110+09:00",
+    "collected_at_jst": "2027-01-01T18:00:31.930612+09:00",
     "status": "partial_parse",
     "source_timestamp_verified": false,
     "coverage": {
@@ -1476,10 +1476,10 @@
     },
     "jgb10y": {
       "source": "tradingview_scanner",
-      "open": 2.768,
-      "high": 2.768,
-      "low": 2.768,
-      "close": 2.768,
+      "open": 2.78,
+      "high": 2.78,
+      "low": 2.78,
+      "close": 2.78,
       "quote_as_of": null,
       "status": "ohlc_present_time_unverified"
     },
@@ -1503,19 +1503,19 @@
     },
     "usdcny": {
       "source": "tradingview_scanner",
-      "open": 6.6635,
-      "high": 6.6731,
-      "low": 6.6628,
-      "close": 6.6654,
+      "open": 6.6654,
+      "high": 6.6654,
+      "low": 6.665,
+      "close": 6.665,
       "quote_as_of": null,
       "status": "ohlc_present_time_unverified"
     },
     "cnyjpy": {
       "source": "tradingview_scanner",
       "open": 24.42,
-      "high": 24.42,
-      "low": 24.405,
-      "close": 24.405,
+      "high": 24.431,
+      "low": 24.394,
+      "close": 24.394,
       "quote_as_of": null,
       "status": "ohlc_present_time_unverified"
     },
@@ -1594,11 +1594,11 @@
   },
   "indicators": {
     "feargreed": {
-      "value": 39.26,
-      "as_of": "2026-12-31T18:21:15+00:00",
+      "value": 40.69,
+      "as_of": "2027-01-01T01:00:00+00:00",
       "rating": "fear",
       "rating_zh": "恐惧",
-      "change_points": -5.17
+      "change_points": -0.08
     },
     "weights": {
       "JP": {
